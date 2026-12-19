@@ -307,6 +307,19 @@ describe('the unit ladder', () => {
         expect(formatValue(1969, year)).toBe('1969');
     });
 
+    it('groups bare counts but never years', () => {
+        const many = data.decks.find(d => d.id === 'many')!.units;
+        const far = data.decks.find(d => d.id === 'far')!.units;
+        expect(formatValue(1969, year)).toBe('1969');
+        expect(formatValue(86400, many)).toBe('86,400');
+        expect(formatValue(12, many)).toBe('12');
+        expect(formatValue(915103765, many)).toBe('915 million');
+        expect(formatValue(86e9, many)).toBe('86 billion');
+        expect(formatValue(384400, far)).toBe('384,400 km');
+        expect(formatValue(4.24 * 9.4607e12, far)).toBe('4.24 light years');
+        expect(formatValue(46.5e9 * 9.4607e12, far)).toBe('46.5 billion light years');
+    });
+
     it('never turns two different values into the same string on one deck', () => {
         for (const deck of data.decks) {
             const shown = deck.cards.map(c => formatValue(c.value, deck.units));

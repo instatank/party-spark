@@ -50,7 +50,8 @@ const formatValue = (v, units) => {
   const abs = Math.abs(x);
   const dp = abs >= 100 ? 0 : abs >= 10 ? 1 : abs >= 1 ? 2 : 4;
   const rounded = Number(x.toFixed(dp));
-  if (!rung.suffix) return String(rounded);
+  if (!rung.suffix && !rung.grouped) return String(rounded);
+  if (!rung.suffix) return rounded.toLocaleString('en-US', { maximumFractionDigits: dp });
   return `${rounded.toLocaleString('en-US', { maximumFractionDigits: dp })} ${rung.suffix}`;
 };
 const correctGap = (lineValues, v) => {

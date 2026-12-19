@@ -41,7 +41,15 @@ export interface LineCard {
  *  `value * factor` followed by `suffix` ("58 g", "397 tonnes", "1.08 billion
  *  km/h"). The ladder is data so a deck spanning nine orders of magnitude
  *  still reads like something a person would say out loud. */
-export interface UnitRung { min: number; factor: number; suffix: string; }
+export interface UnitRung {
+    min: number;
+    factor: number;
+    suffix: string;
+    /** A suffix-less rung prints a bare, ungrouped number — right for years
+     *  ("1969"), wrong for counts ("86400"). `grouped` opts a bare rung back
+     *  into thousands separators ("86,400"). */
+    grouped?: boolean;
+}
 
 export interface LineDeck {
     id: string;
@@ -133,8 +141,9 @@ export function formatValue(v: number, units: readonly UnitRung[]): string {
     const rounded = Number(x.toFixed(dp));
     // A rung with no suffix is a bare number — the year deck. Years are never
     // written with a thousands separator, so grouping is a display bug there
-    // and nowhere else.
-    if (!rung.suffix) return String(rounded);
+    // and nowhere else — a count deck sets `grouped` to get them back.
+    if (!rung.suffix && !rung.grouped) return String(rounded);
+    if (!rung.suffix) return rounded.toLocaleString('en-US', { maximumFractionDigits: dp });
     return `${rounded.toLocaleString('en-US', { maximumFractionDigits: dp })} ${rung.suffix}`;
 }
 

@@ -333,6 +333,8 @@ export const GAME_SUBCATEGORIES: Partial<Record<GameType, SubcatEntry[]>> = {
         { label: 'How Fast',     tags: ['fast', 'speed', 'animals', 'vehicles', 'records'] },
         { label: 'How Long Ago', tags: ['history', 'year', 'invention', 'dates', 'old'] },
         { label: 'How Heavy',    tags: ['heavy', 'weight', 'mass', 'animals', 'kilograms'] },
+        { label: 'How Far Away', tags: ['far', 'distance', 'space', 'planets', 'travel', 'geography'] },
+        { label: 'How Many',     tags: ['many', 'count', 'numbers', 'trivia', 'sport', 'body'] },
     ],
     [GameType.SHORTLIST]: [
         { label: 'The Creature Line-up', tags: ['animals', 'creatures', 'zoo', 'wildlife'] },
