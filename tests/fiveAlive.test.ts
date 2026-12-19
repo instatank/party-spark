@@ -10,8 +10,8 @@ const decks = data as Record<string, string[]>;
 const norm = (s: string) => s.trim().toLowerCase();
 
 describe('5 Alive category decks', () => {
-    it('has the three decks the picker offers', () => {
-        expect(Object.keys(decks).sort()).toEqual(['easy', 'hard', 'spicy']);
+    it('has the four decks the picker offers', () => {
+        expect(Object.keys(decks).sort()).toEqual(['easy', 'hard', 'holidays', 'spicy']);
     });
 
     it.each(Object.keys(decks))('%s has no repeated category', (deck) => {
@@ -24,15 +24,24 @@ describe('5 Alive category decks', () => {
         expect(repeats).toEqual([]);
     });
 
-    it('Easy shares no category with Hard or Social (18+)', () => {
-        const easy = new Set(decks.easy.map(norm));
-        const shared = [...decks.hard, ...decks.spicy].filter(c => easy.has(norm(c)));
+    // The two family decks share nothing with any other deck: nothing from
+    // Social (18+) can reach a family table, and Holidays never re-deals a
+    // category the room just had on Easy.
+    it.each(['easy', 'holidays'])('%s shares no category with any other deck', (deck) => {
+        const mine = new Set(decks[deck].map(norm));
+        const shared = Object.keys(decks)
+            .filter(k => k !== deck)
+            .flatMap(k => decks[k].filter(c => mine.has(norm(c))).map(c => `${k}: ${c}`));
         expect(shared).toEqual([]);
     });
 
     it('Easy stays big enough for a long family evening', () => {
         // 5 per turn: 450 is 90 turns before the session dedupe runs dry.
         expect(decks.easy.length).toBeGreaterThanOrEqual(450);
+    });
+
+    it('Holidays has room for several games before it repeats', () => {
+        expect(decks.holidays.length).toBeGreaterThanOrEqual(100);
     });
 
     it('every label is trimmed and fits the play card', () => {

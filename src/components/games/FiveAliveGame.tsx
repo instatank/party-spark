@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, use } from 'react';
 import { ScreenHeader, Button } from '../ui/Layout';
-import { Timer, ChevronRight, Plus, Zap, ArrowRight, Minus, Flame, Share2 } from 'lucide-react';
+import { Timer, ChevronRight, Plus, Zap, ArrowRight, Minus, Flame, Share2, Gift } from 'lucide-react';
 import TeamRosterRow from '../ui/TeamRosterRow';
 import EndScreen from '../ui/EndScreen';
 import type { LucideIcon } from 'lucide-react';
@@ -23,10 +23,10 @@ interface Props {
     onExit: () => void;
 }
 
-type Difficulty = 'easy' | 'hard' | 'spicy';
+type Difficulty = 'easy' | 'holidays' | 'hard' | 'spicy';
 type Mode = 'named' | 'just_play';
 type GameState =
-    | 'CATEGORY_SELECT'  // pick Easy / Hard
+    | 'CATEGORY_SELECT'  // pick a deck (Easy / Holidays / Hard / Social)
     | 'SETUP'            // player names OR Just Play
     | 'PASS'             // "Pass to <player>" gate (named mode only)
     | 'PLAYING'          // category shown + timer running (auto-starts on entry — no Start button)
@@ -54,6 +54,7 @@ const CATEGORIES_PER_GAME = TOTAL_ROUNDS;
 // hex (not Tailwind classes) so they can drive the left-accent bar + icon.
 const DIFFICULTY_TILES: { id: Difficulty; title: string; tagline: string; color: string; Icon: LucideIcon; adult?: boolean }[] = [
     { id: 'easy',  title: 'Easy',  tagline: 'Broad categories — everyone can play.',       color: '#10B981', Icon: Timer },
+    { id: 'holidays', title: 'Holidays', tagline: 'Christmas, London, football & heroes.', color: '#F59E0B', Icon: Gift },
     { id: 'hard',  title: 'Hard',  tagline: 'Specialist territory. Brains required.',      color: '#E11D48', Icon: Timer },
     { id: 'spicy', title: 'Social', tagline: 'After dark · dating, drinks, drama · 18+',    color: '#BE185D', Icon: Flame, adult: true },
 ];
