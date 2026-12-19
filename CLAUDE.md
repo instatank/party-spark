@@ -30,6 +30,7 @@ This repo is built entirely in Claude Code cloud sessions — there is no local 
 - **No secrets store here** (Anthropic's own docs say not to put API keys in Claude Code cloud env vars). Secrets live in Vercel's env vars — never ask the founder to paste one into chat or a local file.
 - **Blocked host or needs real credentials?** Build it as a route in the deployed app and hand over a URL to open — not a script to run.
 - **Steps the founder performs are browser/dashboard steps** — name the site, the menu, the button.
+- **Shipping is direct to `main`** (founder's standing instruction, 2026-12-19): once `/ship`'s gates are green, push to `main` without opening a PR or asking, verify the production deploy, then run `/wrap` without waiting to be asked.
 
 ## Shared playbook (cross-project — read at session start)
 
