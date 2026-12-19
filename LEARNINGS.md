@@ -254,3 +254,19 @@ Format + method: `playbook/LEARNING_METHOD.md` in `instatank/time-tracker`.
 - Where else: (pending — answer at next wrap)
 - Quiz question: The PR shows a green Vercel tick and CI passed. Name the one place you look to know the app actually deployed, and one reason a platform could break your deploy without you changing a line.
 - Internalized: no
+
+### 2026-12-19 — Wrote "the biggest wave ever surfed" as a card in a deck whose rule is "numbers that never change"
+- What happened: drafting new cards for The Line, I labelled several as records — "The biggest wave ever surfed", "The water speed record", "The marathon world record". The Line's own rule (in CLAUDE.md) is that every value must be non-drifting, and a record drifts by definition. The surfing one was close to going wrong: a bigger 2024 wave is waiting to be made official, and once it is, the card's printed answer would be wrong without anyone touching the app. I caught it on a re-read before shipping and relabelled each card to the specific event ("Sebastian Steudtner's record wave at Nazaré, 2020", "Ken Warby's 1978 water speed record"). No test could have caught it: every number was correct on the day it was written.
+- Concept: a fact that can change needs a label that pins it. "The tallest / fastest / biggest X" is a question whose answer moves. "X, in 2020" is a fact that never does. It's the same family as the 23 September "global player votes" card: the label must say exactly what the number is, because the code will happily show a true number under a false description.
+- In my words: (pending — answer at next wrap)
+- Where else: (pending — answer at next wrap)
+- Quiz question: A card reads "The fastest train in the world — 603 km/h". Why could it be wrong next year without anyone editing the app, and how would you reword it so it never can be?
+- Internalized: no
+
+### 2026-12-19 — The test said the app's number was wrong. The test's own copy of the rule was out of date.
+- What happened: for the How Many deck I taught The Line's number formatter to add commas to plain counts ("86,400" instead of "86400"). The engine tests passed. Then the browser drive failed: "Minutes in a week showed 10,080". The app was right. The drive keeps its own copy of the formatting rule on purpose, so it can check the app independently instead of trusting it, and that copy didn't know about commas. I updated the copy, re-ran clean, and wrote in CLAUDE.md that the two must change together.
+- Concept: an independent checker is a deliberate second copy of a rule. That's where its power comes from: it can disagree with the app. But it also means every rule change has two places to land. When checker and app disagree, the first question is which one is stale, not "fix the app". Here it was the checker; next time it may be the app, and that's the case the copy exists for.
+- In my words: (pending — answer at next wrap)
+- Where else: (pending — answer at next wrap)
+- Quiz question: The app shows "10,080" and the test script insists it should be "10080". Before you change the app, what do you check, and why might the test be the one that's wrong?
+- Internalized: no
