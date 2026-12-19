@@ -1,6 +1,6 @@
 import { GameType, type GameMeta } from './types';
 
-import { Ban, Brain, Mic, Sparkles, Camera, Flame, Zap, VenetianMask, Split, Users, Hand, Compass, CheckCircle2, Wine, Heart, Timer, Link2, Shuffle, Gavel, Target, Layers, Fingerprint, Calculator, ArrowUpNarrowWide, ListOrdered } from 'lucide-react';
+import { Ban, Brain, Mic, Sparkles, Camera, Flame, Zap, VenetianMask, Split, Users, Hand, Compass, CheckCircle2, Wine, Heart, Timer, Link2, Shuffle, Gavel, Target, Layers, Fingerprint, Calculator, ArrowUpNarrowWide, ListOrdered, Lightbulb } from 'lucide-react';
 
 export const GAMES: GameMeta[] = [
     // --- Play Now (ranked) ---
@@ -125,6 +125,14 @@ export const GAMES: GameMeta[] = [
         minPlayers: 1
     },
     {
+        id: GameType.RIDDLE_ME_THIS,
+        title: "Riddle Me This",
+        description: "Classic riddles for the whole family.",
+        icon: "riddle",
+        color: "bg-teal-600",
+        minPlayers: 1
+    },
+    {
         id: GameType.RANK_ME,
         title: "Rank Me",
         description: "Rank five things. See who can read you.",
@@ -227,6 +235,7 @@ export const GAME_RICH_META: Record<GameType, GameRichMeta> = {
     [GameType.ECHO]:                { vibe: 'Recall',   duration: '10 min', players: '2–6',  tags: ['crowd', 'couples', 'memory', 'brain', 'puzzle', 'classic'] },
     [GameType.BALLPARK]:            { vibe: 'Nerve',    duration: '5 min',  players: '1–6',  tags: ['quick', 'solo', 'couples', 'crowd', 'puzzle', 'brain', 'trivia'] },
     [GameType.RANK_ME]:             { vibe: 'Read',     duration: '15 min', players: '2–12', tags: ['couples', 'crowd', 'social', 'reveal', 'know', 'spicy'] },
+    [GameType.RIDDLE_ME_THIS]:      { vibe: 'Think',    duration: '10 min', players: '1–6',  tags: ['solo', 'couples', 'crowd', 'family', 'kids', 'brain', 'puzzle', 'words', 'classic'] },
     [GameType.THE_LINE]:            { vibe: 'Order',    duration: '15 min', players: '1–8',  tags: ['solo', 'couples', 'crowd', 'brain', 'puzzle', 'trivia', 'learn'] },
     // Non-game screens — never listed on Home, entries exist only to satisfy
     // the Record<GameType, …> type.
@@ -352,6 +361,12 @@ export const GAME_SUBCATEGORIES: Partial<Record<GameType, SubcatEntry[]>> = {
         { label: 'Planet & Cosmos', tags: ['space', 'planet', 'cosmos', 'geography', 'ocean', 'nature', 'science'] },
         { label: 'Body & Beasts',   tags: ['body', 'animals', 'beasts', 'human', 'biology', 'nature'] },
     ],
+    [GameType.RIDDLE_ME_THIS]: [
+        { label: 'Little Riddlers', tags: ['kids', 'easy', 'children', 'family', 'jokes'] },
+        { label: 'Brain Ticklers',  tags: ['what am i', 'classic', 'family', 'medium'] },
+        { label: 'Head Scratchers', tags: ['hard', 'tricky', 'trick questions', 'lateral thinking', 'brain teasers'] },
+        { label: 'Mix it up',       tags: ['mix', 'all', 'random'] },
+    ],
     [GameType.LINKED]: [
         { label: 'Easy',      tags: ['easy', 'casual', 'family', 'words'] },
         { label: 'Hard',      tags: ['hard', 'challenging', 'words'] },
@@ -402,6 +417,7 @@ export const getIcon = (name: string, size: number = 24) => {
         case 'calculator': return <Calculator size={size} />;
         case 'sequence': return <ArrowUpNarrowWide size={size} />;
         case 'rank': return <ListOrdered size={size} />;
+        case 'riddle': return <Lightbulb size={size} />;
         default: return <Sparkles size={size} />;
     }
 };

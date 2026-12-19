@@ -48,6 +48,7 @@ const ELIGIBLE_GAME_IDS: GameType[] = [
     GameType.SHORTLIST,
     GameType.TARGET,
     GameType.THE_LINE,
+    GameType.RIDDLE_ME_THIS,
 ];
 
 const ELIGIBLE_GAMES = ELIGIBLE_GAME_IDS

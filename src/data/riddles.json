@@ -1,0 +1,1072 @@
+{
+  "decks": [
+    {
+      "id": "kids",
+      "name": "Little Riddlers",
+      "tagline": "Quick wins for young detectives",
+      "color": "#10B981",
+      "items": [
+        {
+          "id": "k_001",
+          "q": "What has hands but can't clap?",
+          "a": "A clock",
+          "hint": "You look at it to find out if it's bedtime.",
+          "why": "The pointers on a clock are called its hands."
+        },
+        {
+          "id": "k_002",
+          "q": "What has to be broken before you can use it?",
+          "a": "An egg",
+          "hint": "You might have one for breakfast."
+        },
+        {
+          "id": "k_003",
+          "q": "What has a neck but no head?",
+          "a": "A bottle",
+          "hint": "You pour drinks out of it."
+        },
+        {
+          "id": "k_004",
+          "q": "What gets wetter the more it dries?",
+          "a": "A towel",
+          "hint": "You grab it after a bath."
+        },
+        {
+          "id": "k_005",
+          "q": "What has four legs but can't walk?",
+          "a": "A table (or a chair!)",
+          "hint": "You eat your dinner on it."
+        },
+        {
+          "id": "k_006",
+          "q": "What has one eye but can't see?",
+          "a": "A needle",
+          "hint": "Grandma might use it to sew on a button.",
+          "why": "The little hole you push the thread through is called the eye."
+        },
+        {
+          "id": "k_007",
+          "q": "What goes up but never comes down?",
+          "a": "Your age",
+          "hint": "It changes on your birthday."
+        },
+        {
+          "id": "k_008",
+          "q": "What has lots of teeth but can't bite?",
+          "a": "A comb",
+          "hint": "You use it to tidy your hair."
+        },
+        {
+          "id": "k_009",
+          "q": "What can you catch but never throw?",
+          "a": "A cold",
+          "hint": "It makes you sneeze and sniffle."
+        },
+        {
+          "id": "k_010",
+          "q": "What is full of holes but can still hold water?",
+          "a": "A sponge",
+          "hint": "You'll find one next to the kitchen sink."
+        },
+        {
+          "id": "k_011",
+          "q": "What has keys but can't open a single door?",
+          "a": "A piano",
+          "hint": "You can play music on it."
+        },
+        {
+          "id": "k_012",
+          "q": "What has a thumb and four fingers but isn't alive?",
+          "a": "A glove",
+          "hint": "You wear it when it's cold outside."
+        },
+        {
+          "id": "k_013",
+          "q": "What has a head and a tail but no body?",
+          "a": "A coin",
+          "hint": "You might keep it in a piggy bank.",
+          "why": "The two sides of a coin are called heads and tails."
+        },
+        {
+          "id": "k_014",
+          "q": "What goes up when the rain comes down?",
+          "a": "An umbrella",
+          "hint": "You hold it over your head."
+        },
+        {
+          "id": "k_015",
+          "q": "What has bark but never bites?",
+          "a": "A tree",
+          "hint": "Birds build their nests in it.",
+          "why": "Bark is the rough outside skin of a tree."
+        },
+        {
+          "id": "k_016",
+          "q": "What kind of room has no doors and no windows?",
+          "a": "A mushroom",
+          "hint": "It grows in the forest, and some people put it on pizza.",
+          "why": "Mush-ROOM!"
+        },
+        {
+          "id": "k_017",
+          "q": "What do you call a bear with no teeth?",
+          "a": "A gummy bear",
+          "hint": "You can eat this one. It's a sweet.",
+          "why": "With no teeth, all it can do is gum its food."
+        },
+        {
+          "id": "k_018",
+          "q": "Which building has the most stories?",
+          "a": "A library",
+          "hint": "It's full of books.",
+          "why": "Stories can mean floors of a building, or the tales inside books!"
+        },
+        {
+          "id": "k_019",
+          "q": "I'm tall when I'm young and short when I'm old. What am I?",
+          "a": "A candle",
+          "hint": "You blow it out on a birthday cake."
+        },
+        {
+          "id": "k_020",
+          "q": "What has four wheels and flies?",
+          "a": "A bin lorry",
+          "hint": "It comes down your street to empty the bins.",
+          "why": "Not flying in the sky. Flies, the buzzy insects!"
+        },
+        {
+          "id": "k_021",
+          "q": "What has ears but can't hear a thing?",
+          "a": "Corn",
+          "hint": "It's yellow, and you can eat it on the cob.",
+          "why": "Each cob of corn is called an ear."
+        },
+        {
+          "id": "k_022",
+          "q": "What has a ring but no finger?",
+          "a": "A telephone",
+          "hint": "It makes a noise when someone calls you."
+        },
+        {
+          "id": "k_023",
+          "q": "Which is heavier: a kilo of feathers or a kilo of bricks?",
+          "a": "Neither, they both weigh a kilo",
+          "hint": "Look at how much of each there is."
+        },
+        {
+          "id": "k_024",
+          "q": "What has a bottom at the top?",
+          "a": "Your legs",
+          "hint": "Look down at yourself.",
+          "why": "Your bottom sits right at the top of your legs!"
+        },
+        {
+          "id": "k_025",
+          "q": "What goes through towns and over hills but never moves?",
+          "a": "A road",
+          "hint": "Cars drive along it."
+        },
+        {
+          "id": "k_026",
+          "q": "What has lots of eyes but can't see?",
+          "a": "A potato",
+          "hint": "You can mash it, bake it or make chips out of it.",
+          "why": "The little bumps on a potato are called eyes."
+        },
+        {
+          "id": "k_027",
+          "q": "What has a tongue but can't talk?",
+          "a": "A shoe",
+          "hint": "It has laces.",
+          "why": "The flap under the laces is called the tongue."
+        },
+        {
+          "id": "k_028",
+          "q": "What's orange and sounds like a parrot?",
+          "a": "A carrot",
+          "hint": "Rabbits love to munch them.",
+          "why": "Parrot... carrot!"
+        },
+        {
+          "id": "k_029",
+          "q": "What falls all the time but never gets hurt?",
+          "a": "Rain",
+          "hint": "Look up at a big grey cloud."
+        },
+        {
+          "id": "k_030",
+          "q": "What do you call a dinosaur that's fast asleep?",
+          "a": "A dino-snore",
+          "hint": "Listen to the noise it makes while it sleeps.",
+          "why": "Dino-SAUR, dino-SNORE!"
+        },
+        {
+          "id": "k_031",
+          "q": "What goes up and down but never moves?",
+          "a": "The stairs",
+          "hint": "You climb them to get to bed."
+        },
+        {
+          "id": "k_032",
+          "q": "What lets you look right through a wall?",
+          "a": "A window",
+          "hint": "It has glass in it."
+        },
+        {
+          "id": "k_033",
+          "q": "What two things can you never eat for breakfast?",
+          "a": "Lunch and dinner",
+          "hint": "Think about the meals of the day."
+        },
+        {
+          "id": "k_034",
+          "q": "What did the sea say to the beach?",
+          "a": "Nothing, it just waved",
+          "hint": "Watch what the water does at the seaside.",
+          "why": "The sea makes waves, so it waved!"
+        },
+        {
+          "id": "k_035",
+          "q": "What do you get if you cross a snowman with a vampire?",
+          "a": "Frostbite",
+          "hint": "Snowmen are cold. Vampires... bite.",
+          "why": "Frost from the snowman, bite from the vampire."
+        },
+        {
+          "id": "k_036",
+          "q": "What kind of band never plays any music?",
+          "a": "A rubber band",
+          "hint": "You use it to hold things together."
+        },
+        {
+          "id": "k_037",
+          "q": "What two keys can't open any door?",
+          "a": "A monkey and a donkey",
+          "hint": "They're both animals you might see at a zoo or a farm.",
+          "why": "Mon-KEY and don-KEY!"
+        },
+        {
+          "id": "k_038",
+          "q": "What do you call a fish with no eye?",
+          "a": "A fsh",
+          "hint": "Try spelling it.",
+          "why": "Take the 'i' out of fish!"
+        },
+        {
+          "id": "k_039",
+          "q": "Which letter of the alphabet has the most water?",
+          "a": "The letter C",
+          "hint": "Say the letters out loud. One sounds like somewhere very wet.",
+          "why": "C sounds just like sea!"
+        },
+        {
+          "id": "k_040",
+          "q": "What do you call a deer with no eyes?",
+          "a": "No idea",
+          "hint": "Say it out loud: no-eye deer...",
+          "why": "No-eye deer sounds like no idea!"
+        },
+        {
+          "id": "k_041",
+          "q": "What do you call a bull that's sleeping?",
+          "a": "A bulldozer",
+          "hint": "It's also a big yellow digger on a building site.",
+          "why": "A dozing bull is a bull-dozer!"
+        },
+        {
+          "id": "k_042",
+          "q": "What do you call a group of whales playing music?",
+          "a": "An orca-stra",
+          "hint": "Think of a big band with violins and drums.",
+          "why": "Orca, the whale, plus orchestra!"
+        },
+        {
+          "id": "k_043",
+          "q": "What do you call a pig that does karate?",
+          "a": "A pork chop",
+          "hint": "Think about what meat comes from a pig, and a karate move.",
+          "why": "Pork, from a pig, plus a karate chop!"
+        },
+        {
+          "id": "k_044",
+          "q": "What's the hardest thing about learning to ride a bike?",
+          "a": "The ground",
+          "hint": "What do you land on when you fall off?"
+        },
+        {
+          "id": "k_045",
+          "q": "What's red and bad for your teeth?",
+          "a": "A brick",
+          "hint": "It's not a sweet. Think about what would happen if one hit you."
+        },
+        {
+          "id": "k_046",
+          "q": "Which room do ghosts stay away from?",
+          "a": "The living room",
+          "hint": "Ghosts aren't alive...",
+          "why": "Ghosts aren't living, so they skip the living room!"
+        },
+        {
+          "id": "k_047",
+          "q": "What gets answered even though it never asks a question?",
+          "a": "A doorbell",
+          "hint": "Ding-dong!"
+        },
+        {
+          "id": "k_048",
+          "q": "I'm found in socks, scarves and mittens, and in the paws of playful kittens. What am I?",
+          "a": "Wool",
+          "hint": "Grandma knits with a ball of it."
+        },
+        {
+          "id": "k_049",
+          "q": "If you drop me I might crack, but smile at me and I'll always smile back. What am I?",
+          "a": "A mirror",
+          "hint": "You look in it to brush your hair."
+        },
+        {
+          "id": "k_050",
+          "q": "What belongs to you, but other people use it more than you do?",
+          "a": "Your name",
+          "hint": "People call it out to get your attention."
+        },
+        {
+          "id": "k_051",
+          "q": "What has a spine but no bones?",
+          "a": "A book",
+          "hint": "You read it at bedtime.",
+          "why": "The spine is the edge with the title on it."
+        },
+        {
+          "id": "k_052",
+          "q": "What runs all the way around the garden but never moves?",
+          "a": "A fence",
+          "hint": "It stops the dog getting out."
+        },
+        {
+          "id": "k_053",
+          "q": "What has lots of needles but can't sew?",
+          "a": "A pine tree",
+          "hint": "One might come inside your house in December."
+        },
+        {
+          "id": "k_054",
+          "q": "What has a foot but no legs?",
+          "a": "A snail",
+          "hint": "It's slow and carries its house on its back.",
+          "why": "A snail glides along on one big, slimy foot."
+        },
+        {
+          "id": "k_055",
+          "q": "What do you call a man with no body and just a nose?",
+          "a": "Nobody nose",
+          "hint": "If he has no body, he's no-...?",
+          "why": "Nobody nose... nobody knows!"
+        },
+        {
+          "id": "k_056",
+          "q": "I float in the sky, I'm fluffy and white, and when I get grumpy I turn grey and cry. What am I?",
+          "a": "A cloud",
+          "hint": "Look up on a sunny day."
+        },
+        {
+          "id": "k_057",
+          "q": "I come in a bunch, I wear a yellow jacket, and you have to take it off before you eat me. What am I?",
+          "a": "A banana",
+          "hint": "Monkeys love them."
+        },
+        {
+          "id": "k_058",
+          "q": "What goes 'zzub, zzub'?",
+          "a": "A bee flying backwards",
+          "hint": "Read it from right to left.",
+          "why": "Buzz backwards is zzub!"
+        },
+        {
+          "id": "k_059",
+          "q": "I have a carrot for a nose and coal for eyes, and I disappear when the sun comes out. What am I?",
+          "a": "A snowman",
+          "hint": "You build it in winter."
+        },
+        {
+          "id": "k_060",
+          "q": "I look like a horse in stripy pyjamas. What am I?",
+          "a": "A zebra",
+          "hint": "You might spot one on safari."
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "name": "Brain Ticklers",
+      "tagline": "Classic what-am-I riddles",
+      "color": "#F59E0B",
+      "items": [
+        {
+          "id": "m_001",
+          "q": "What runs but never walks, has a mouth but never talks, and has a bed but never sleeps?",
+          "a": "A river",
+          "hint": "Fish live in it.",
+          "why": "A river runs, it meets the sea at its mouth, and the bottom is its bed."
+        },
+        {
+          "id": "m_002",
+          "q": "What can travel all around the world while staying in one corner?",
+          "a": "A stamp",
+          "hint": "Think about a letter in the post."
+        },
+        {
+          "id": "m_003",
+          "q": "What gets bigger the more you take away from it?",
+          "a": "A hole",
+          "hint": "Dig, dig, dig..."
+        },
+        {
+          "id": "m_004",
+          "q": "Some months have 31 days, some have 30. How many have 28?",
+          "a": "All of them",
+          "hint": "Read the question very carefully.",
+          "why": "Every month has at least 28 days!"
+        },
+        {
+          "id": "m_005",
+          "q": "What can fill a whole room but takes up no space at all?",
+          "a": "Light",
+          "hint": "Flick a switch."
+        },
+        {
+          "id": "m_006",
+          "q": "It's black when you buy it, red when you use it, and grey when you throw it away. What is it?",
+          "a": "Charcoal",
+          "hint": "Think of a barbecue."
+        },
+        {
+          "id": "m_007",
+          "q": "What can you hold in your right hand but never in your left?",
+          "a": "Your left hand",
+          "hint": "Try it. What can't your left hand hold?"
+        },
+        {
+          "id": "m_008",
+          "q": "What starts with T, ends with T, and has T in it?",
+          "a": "A teapot",
+          "hint": "You'd find it in a kitchen.",
+          "why": "It starts with T, ends with T, and it's full of tea!"
+        },
+        {
+          "id": "m_009",
+          "q": "What do you throw out when you want to use it, and pull in when you're done?",
+          "a": "An anchor",
+          "hint": "You'd find it on a boat."
+        },
+        {
+          "id": "m_010",
+          "q": "I have no hands, no feet and no wings, but I climb all the way to the sky. What am I?",
+          "a": "Smoke",
+          "hint": "Where there's fire..."
+        },
+        {
+          "id": "m_011",
+          "q": "The more you take, the more you leave behind. What are they?",
+          "a": "Footsteps",
+          "hint": "Go for a walk on a sandy beach."
+        },
+        {
+          "id": "m_012",
+          "q": "What starts with E, ends with E, and only has one letter in it?",
+          "a": "An envelope",
+          "hint": "Think about the post again.",
+          "why": "The letter inside is a letter you post, not a letter of the alphabet."
+        },
+        {
+          "id": "m_013",
+          "q": "What can you break without ever touching it?",
+          "a": "A promise",
+          "hint": "Cross your heart..."
+        },
+        {
+          "id": "m_014",
+          "q": "Where does today come before yesterday?",
+          "a": "In the dictionary",
+          "hint": "Think about alphabetical order."
+        },
+        {
+          "id": "m_015",
+          "q": "I have cities but no houses, forests but no trees, and water but no fish. What am I?",
+          "a": "A map",
+          "hint": "You'd use it to find your way."
+        },
+        {
+          "id": "m_016",
+          "q": "I have keys but no locks, a space but no room, and you can enter but you can't go inside. What am I?",
+          "a": "A keyboard",
+          "hint": "You type on it."
+        },
+        {
+          "id": "m_017",
+          "q": "What flies without any wings?",
+          "a": "Time",
+          "hint": "It goes quickly when you're having fun."
+        },
+        {
+          "id": "m_018",
+          "q": "What can you keep after you've given it to someone?",
+          "a": "Your word",
+          "hint": "It's what you give when you promise something."
+        },
+        {
+          "id": "m_019",
+          "q": "What has 13 hearts but no other organs?",
+          "a": "A pack of cards",
+          "hint": "You might play snap with it.",
+          "why": "There are 13 cards in the hearts suit."
+        },
+        {
+          "id": "m_020",
+          "q": "What's easy to get into but hard to get out of?",
+          "a": "Trouble",
+          "hint": "Parents often say you're in it."
+        },
+        {
+          "id": "m_021",
+          "q": "What kind of tree can you hold in your hand?",
+          "a": "A palm",
+          "hint": "Look at your hand.",
+          "why": "The flat inside of your hand is your palm, like a palm tree."
+        },
+        {
+          "id": "m_022",
+          "q": "Which word is spelled wrong in every dictionary?",
+          "a": "Wrong",
+          "hint": "The answer is hiding in the question."
+        },
+        {
+          "id": "m_023",
+          "q": "What has one head, one foot and four legs?",
+          "a": "A bed",
+          "hint": "You lie on it every night.",
+          "why": "A bed has a head end, a foot end and four legs."
+        },
+        {
+          "id": "m_024",
+          "q": "A rooster lays an egg on the very top of a pointy roof. Which way does the egg roll?",
+          "a": "It doesn't. Roosters don't lay eggs!",
+          "hint": "Is a rooster a boy or a girl?"
+        },
+        {
+          "id": "m_025",
+          "q": "It has the head of a cat, the feet of a cat and the tail of a cat, but it isn't a cat. What is it?",
+          "a": "A kitten",
+          "hint": "It's very small and very cute."
+        },
+        {
+          "id": "m_026",
+          "q": "What's always coming but never arrives?",
+          "a": "Tomorrow",
+          "hint": "When it gets here, it has a different name."
+        },
+        {
+          "id": "m_027",
+          "q": "What can be cracked, made, told and played?",
+          "a": "A joke",
+          "hint": "It should make you laugh."
+        },
+        {
+          "id": "m_028",
+          "q": "Peel off my skin and I won't cry, but you will. What am I?",
+          "a": "An onion",
+          "hint": "It's a vegetable that stings your eyes."
+        },
+        {
+          "id": "m_029",
+          "q": "What kind of bow can never be tied?",
+          "a": "A rainbow",
+          "hint": "Look up after the rain."
+        },
+        {
+          "id": "m_030",
+          "q": "What can you serve but never eat?",
+          "a": "A tennis ball",
+          "hint": "Think about Wimbledon."
+        },
+        {
+          "id": "m_031",
+          "q": "Which word has all 26 letters in it?",
+          "a": "Alphabet",
+          "hint": "Not a long word. Think about what the 26 letters are called.",
+          "why": "The alphabet contains all 26 letters!"
+        },
+        {
+          "id": "m_032",
+          "q": "What's as big as an elephant but weighs nothing at all?",
+          "a": "An elephant's shadow",
+          "hint": "Stand in the sun and look down."
+        },
+        {
+          "id": "m_033",
+          "q": "You can see me in the water, but I never get wet. What am I?",
+          "a": "A reflection",
+          "hint": "Look into a still pond."
+        },
+        {
+          "id": "m_034",
+          "q": "What kind of coat can only be put on when it's wet?",
+          "a": "A coat of paint",
+          "hint": "Think about decorating a room."
+        },
+        {
+          "id": "m_035",
+          "q": "What's the longest word in the dictionary?",
+          "a": "Smiles",
+          "hint": "Look between the first and last letters.",
+          "why": "There's a 'mile' between the first and last letters!"
+        },
+        {
+          "id": "m_036",
+          "q": "Johnny's mum has three children. The first is called April, the second is called May. What's the third one called?",
+          "a": "Johnny",
+          "hint": "Read the very first word again."
+        },
+        {
+          "id": "m_037",
+          "q": "Which side of a cat has the most fur?",
+          "a": "The outside",
+          "hint": "Don't think about left or right."
+        },
+        {
+          "id": "m_038",
+          "q": "You walk into a dark room with a match. There's a candle, an oil lamp and a fireplace. What do you light first?",
+          "a": "The match",
+          "hint": "What do you need before you can light anything?"
+        },
+        {
+          "id": "m_039",
+          "q": "I'm easy to lift but hard to throw. What am I?",
+          "a": "A feather",
+          "hint": "Birds are covered in them."
+        },
+        {
+          "id": "m_040",
+          "q": "What has to be taken before you can get it?",
+          "a": "A photo",
+          "hint": "Say cheese!"
+        },
+        {
+          "id": "m_041",
+          "q": "If two's company and three's a crowd, what are four and five?",
+          "a": "Nine",
+          "hint": "Do some maths."
+        },
+        {
+          "id": "m_042",
+          "q": "The more of me there is, the less you can see. What am I?",
+          "a": "Darkness",
+          "hint": "Turn off all the lights."
+        },
+        {
+          "id": "m_043",
+          "q": "A man walked home in the pouring rain with no umbrella and no hat, but not a single hair on his head got wet. How?",
+          "a": "He was bald",
+          "hint": "Think about his hair."
+        },
+        {
+          "id": "m_044",
+          "q": "What goes up and down the stairs without ever moving?",
+          "a": "The carpet",
+          "hint": "It's soft and covers every step."
+        },
+        {
+          "id": "m_045",
+          "q": "What do you call it when it rains chickens and ducks?",
+          "a": "Fowl weather",
+          "hint": "Chickens and ducks are both a kind of bird called...",
+          "why": "Fowl means farm birds, and it sounds like foul, which means nasty."
+        },
+        {
+          "id": "m_046",
+          "q": "What do you lose every time you stand up?",
+          "a": "Your lap",
+          "hint": "It's where a cat might sit on you.",
+          "why": "Your lap only exists when you're sitting down."
+        },
+        {
+          "id": "m_047",
+          "q": "I grow in winter, vanish in summer, and grow downwards with my point at the bottom. What am I?",
+          "a": "An icicle",
+          "hint": "Look at the edge of a frozen roof."
+        },
+        {
+          "id": "m_048",
+          "q": "Which cheese is made backwards?",
+          "a": "Edam",
+          "hint": "Spell 'made' backwards.",
+          "why": "M-A-D-E backwards is E-D-A-M!"
+        },
+        {
+          "id": "m_049",
+          "q": "What do you buy to eat with but never eat?",
+          "a": "Cutlery",
+          "hint": "It's in the kitchen drawer."
+        },
+        {
+          "id": "m_050",
+          "q": "What has a neck but no head, and two arms but no hands?",
+          "a": "A shirt",
+          "hint": "You wear it."
+        },
+        {
+          "id": "m_051",
+          "q": "What starts with P, ends with E, and has thousands of letters in it?",
+          "a": "The post office",
+          "hint": "The letters aren't the alphabet kind.",
+          "why": "It begins with P, ends with E, and it's full of letters. The kind you post!"
+        },
+        {
+          "id": "m_052",
+          "q": "What do you call a boomerang that doesn't come back?",
+          "a": "A stick",
+          "hint": "What is it, if it can't do its one trick?"
+        },
+        {
+          "id": "m_053",
+          "q": "What's black and white and read all over?",
+          "a": "A newspaper",
+          "hint": "Your grandad might read one at breakfast.",
+          "why": "Read sounds like red: black print, white paper, read all over."
+        },
+        {
+          "id": "m_054",
+          "q": "What gets hit on the head every day but never complains?",
+          "a": "A nail",
+          "hint": "You'll need a hammer."
+        },
+        {
+          "id": "m_055",
+          "q": "What goes all the way around the world but never leaves the ground?",
+          "a": "The equator",
+          "hint": "It's an imaginary line on a globe."
+        }
+      ]
+    },
+    {
+      "id": "tricky",
+      "name": "Head Scratchers",
+      "tagline": "Trick questions and twists",
+      "color": "#8B5CF6",
+      "items": [
+        {
+          "id": "h_001",
+          "q": "Forwards I'm heavy, backwards I'm not. What am I?",
+          "a": "Ton",
+          "hint": "Spell the answer backwards.",
+          "why": "T-O-N backwards is N-O-T."
+        },
+        {
+          "id": "h_002",
+          "q": "Poor people have it, rich people need it, and if you eat it you'll starve. What is it?",
+          "a": "Nothing",
+          "hint": "The answer is... not anything at all."
+        },
+        {
+          "id": "h_003",
+          "q": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+          "a": "The letter M",
+          "hint": "Look at the spelling, not the time."
+        },
+        {
+          "id": "h_004",
+          "q": "If you have me, you want to share me. If you share me, you don't have me any more. What am I?",
+          "a": "A secret",
+          "hint": "Promise not to tell anyone?"
+        },
+        {
+          "id": "h_005",
+          "q": "A girl fell off a very tall ladder but didn't get hurt at all. How?",
+          "a": "She fell off the bottom step",
+          "hint": "How high up was she?"
+        },
+        {
+          "id": "h_006",
+          "q": "What's at the end of a rainbow?",
+          "a": "The letter W",
+          "hint": "Not gold. Spell it.",
+          "why": "Rainbo-W!"
+        },
+        {
+          "id": "h_007",
+          "q": "Which word gets shorter when you add two letters to it?",
+          "a": "Short",
+          "hint": "The answer is in the question.",
+          "why": "Add E and R to short and you get shorter!"
+        },
+        {
+          "id": "h_008",
+          "q": "A cowboy rode into town on Friday, stayed three nights, and rode out on Friday. How?",
+          "a": "His horse was called Friday",
+          "hint": "What was he riding?"
+        },
+        {
+          "id": "h_009",
+          "q": "I have branches, but no leaves, no trunk and no fruit. What am I?",
+          "a": "A bank",
+          "hint": "It's where money is kept.",
+          "why": "A bank has branches in lots of different towns."
+        },
+        {
+          "id": "h_010",
+          "q": "I'm lighter than a feather, but even the strongest person can't hold me for more than a few minutes. What am I?",
+          "a": "Your breath",
+          "hint": "Puff out your cheeks."
+        },
+        {
+          "id": "h_011",
+          "q": "What tastes better than it smells?",
+          "a": "Your tongue",
+          "hint": "Which part of you does the tasting?",
+          "why": "Your tongue tastes things, but it can't smell anything at all."
+        },
+        {
+          "id": "h_012",
+          "q": "How can someone go eight days without sleep?",
+          "a": "They sleep at night",
+          "hint": "Days, not nights..."
+        },
+        {
+          "id": "h_013",
+          "q": "I'm an odd number. Take away one letter and I become even. What number am I?",
+          "a": "Seven",
+          "hint": "Spell out the odd numbers.",
+          "why": "Take the S off seven and you get even!"
+        },
+        {
+          "id": "h_014",
+          "q": "You're running a race and you overtake the person in second place. What place are you in now?",
+          "a": "Second",
+          "hint": "You took their spot, not the leader's."
+        },
+        {
+          "id": "h_015",
+          "q": "Feed me and I live. Give me a drink and I die. What am I?",
+          "a": "Fire",
+          "hint": "You'd put sticks on it to keep it going."
+        },
+        {
+          "id": "h_016",
+          "q": "What's in seasons, seconds, centuries and minutes, but not in decades, years or days?",
+          "a": "The letter N",
+          "hint": "Look at the spelling, not the time."
+        },
+        {
+          "id": "h_017",
+          "q": "What travels faster, heat or cold?",
+          "a": "Heat, because you can catch a cold",
+          "hint": "Think of something you get when you're poorly."
+        },
+        {
+          "id": "h_018",
+          "q": "A man looks at a photo and says: 'Brothers and sisters I have none, but that man's father is my father's son.' Who's in the photo?",
+          "a": "His son",
+          "hint": "Who is 'my father's son', if he has no brothers?",
+          "why": "He has no brothers, so 'my father's son' is the man himself. So the man in the photo has him for a father: it's his son."
+        },
+        {
+          "id": "h_019",
+          "q": "What's in the middle of Paris?",
+          "a": "The letter R",
+          "hint": "Spell it out. P, A...",
+          "why": "P-A-R-I-S. The middle letter is R!"
+        },
+        {
+          "id": "h_020",
+          "q": "How many letters are there in 'the alphabet'?",
+          "a": "Eleven",
+          "hint": "Count the letters in the words themselves.",
+          "why": "T-H-E is 3, A-L-P-H-A-B-E-T is 8. That's 11!"
+        },
+        {
+          "id": "h_021",
+          "q": "Which is correct: 'the yolk of the egg is white' or 'the yolk of the egg are white'?",
+          "a": "Neither. Yolks are yellow!",
+          "hint": "Forget the grammar. Picture a fried egg."
+        },
+        {
+          "id": "h_022",
+          "q": "What walks on four legs in the morning, two legs at noon, and three legs in the evening?",
+          "a": "A person",
+          "hint": "Morning, noon and evening are the stages of a life.",
+          "why": "A baby crawls, a grown-up walks, and an old person uses a walking stick."
+        },
+        {
+          "id": "h_023",
+          "q": "What can you hold without ever touching it?",
+          "a": "A conversation",
+          "hint": "You do it with your words."
+        },
+        {
+          "id": "h_024",
+          "q": "Two fathers and two sons go fishing. They catch three fish, and each of them takes one home. How?",
+          "a": "A grandad, his son and his grandson",
+          "hint": "Can one person be a father and a son at the same time?"
+        },
+        {
+          "id": "h_025",
+          "q": "Forwards or backwards I read the same, and the middle of the day is my name. What am I?",
+          "a": "Noon",
+          "hint": "It's another word for 12 o'clock."
+        },
+        {
+          "id": "h_026",
+          "q": "What question can you never truthfully answer 'yes' to?",
+          "a": "\"Are you asleep?\"",
+          "hint": "You'd have to be awake to answer."
+        },
+        {
+          "id": "h_027",
+          "q": "There's Mr Bigger, Mrs Bigger and their baby. Who's the biggest?",
+          "a": "The baby, because he's a little Bigger",
+          "hint": "It's a pun on their surname."
+        },
+        {
+          "id": "h_028",
+          "q": "When is a door not a door?",
+          "a": "When it's ajar",
+          "hint": "Think about a door that's only slightly open.",
+          "why": "Ajar means slightly open... and it sounds like 'a jar'!"
+        },
+        {
+          "id": "h_029",
+          "q": "I'm a word of six letters. Take one away and twelve is what's left. What am I?",
+          "a": "Dozens",
+          "hint": "Another word for twelve is a...",
+          "why": "Take the S off dozens and you get dozen, which is twelve."
+        },
+        {
+          "id": "h_030",
+          "q": "An electric train is heading north and the wind is blowing south. Which way does the smoke go?",
+          "a": "There's no smoke. It's electric!",
+          "hint": "What kind of train is it?"
+        },
+        {
+          "id": "h_031",
+          "q": "What's so delicate that just saying its name breaks it?",
+          "a": "Silence",
+          "hint": "Shhh..."
+        },
+        {
+          "id": "h_032",
+          "q": "Which word has three double letters in a row?",
+          "a": "Bookkeeper",
+          "hint": "It's someone who keeps track of money.",
+          "why": "b-OO-KK-EE-per!"
+        },
+        {
+          "id": "h_033",
+          "q": "A man pushes his car up to a hotel and tells the owner he's bankrupt. Why?",
+          "a": "He's playing Monopoly",
+          "hint": "It's a board game."
+        },
+        {
+          "id": "h_034",
+          "q": "Lay me on my side and I'm everything. Cut me in half and I'm nothing. What am I?",
+          "a": "The number 8",
+          "hint": "Picture its shape lying down.",
+          "why": "On its side it's the infinity sign. Cut across the middle, you get two zeros."
+        },
+        {
+          "id": "h_035",
+          "q": "Which word looks the same upside down and backwards?",
+          "a": "SWIMS",
+          "hint": "It's something you do in a pool. Write it in capital letters."
+        },
+        {
+          "id": "h_036",
+          "q": "There are three apples and you take away two. How many do you have?",
+          "a": "Two",
+          "hint": "How many did YOU take?"
+        },
+        {
+          "id": "h_037",
+          "q": "How many of each animal did Moses take onto the ark?",
+          "a": "None. It was Noah's ark!",
+          "hint": "Check who built the ark."
+        },
+        {
+          "id": "h_038",
+          "q": "A farmer has 17 sheep. All but 9 run away. How many are left?",
+          "a": "Nine sheep",
+          "hint": "Read 'all but 9' slowly."
+        },
+        {
+          "id": "h_039",
+          "q": "What's the next letter: J, F, M, A, M, J, J, A...?",
+          "a": "S",
+          "hint": "Think about the calendar.",
+          "why": "They're the months: January, February... August, September!"
+        },
+        {
+          "id": "h_040",
+          "q": "A red house is made of red bricks and a blue house is made of blue bricks. What's a greenhouse made of?",
+          "a": "Glass",
+          "hint": "Think about where plants grow."
+        },
+        {
+          "id": "h_041",
+          "q": "Divide 30 by a half and add 10. What do you get?",
+          "a": "70",
+          "hint": "Dividing by a half isn't the same as halving.",
+          "why": "30 divided by a half is 60 (how many halves in 30?). Add 10 and you get 70."
+        },
+        {
+          "id": "h_042",
+          "q": "A butcher's assistant is very tall and wears size 12 shoes. What does he weigh?",
+          "a": "Meat",
+          "hint": "Think about his job."
+        },
+        {
+          "id": "h_043",
+          "q": "How many birthdays does the average person have?",
+          "a": "One",
+          "hint": "How many times were you born?",
+          "why": "You're only born once. The rest are anniversaries of it!"
+        },
+        {
+          "id": "h_044",
+          "q": "Before Mount Everest was discovered, what was the tallest mountain in the world?",
+          "a": "Mount Everest",
+          "hint": "Did it get taller when people found it?"
+        },
+        {
+          "id": "h_045",
+          "q": "What breaks but never falls, and what falls but never breaks?",
+          "a": "Day breaks and night falls",
+          "hint": "Think about the sun going up and down."
+        },
+        {
+          "id": "h_046",
+          "q": "It's taken from a mine and locked inside a wooden case it never leaves, yet almost everyone uses it. What is it?",
+          "a": "Pencil lead",
+          "hint": "You write with it."
+        },
+        {
+          "id": "h_047",
+          "q": "What can be stolen, mistaken or changed, but never leaves you your whole life?",
+          "a": "Your identity",
+          "hint": "It's who you are."
+        },
+        {
+          "id": "h_048",
+          "q": "I speak without a mouth and hear without ears. I have no body, but I come alive in the wind. What am I?",
+          "a": "An echo",
+          "hint": "Shout into a big empty cave."
+        },
+        {
+          "id": "h_049",
+          "q": "Which month of the year is the shortest?",
+          "a": "May",
+          "hint": "Count the letters, not the days.",
+          "why": "M-A-Y has only three letters!"
+        }
+      ]
+    }
+  ]
+}

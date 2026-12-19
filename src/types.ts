@@ -30,6 +30,7 @@ export enum GameType {
     TARGET = 'TARGET',
     THE_LINE = 'THE_LINE',
     RANK_ME = 'RANK_ME',
+    RIDDLE_ME_THIS = 'RIDDLE_ME_THIS',
     // Non-game screens routed through the same switch:
     GAME_NIGHT = 'GAME_NIGHT',   // crew playlist flow (setup / hub / recap)
     STATS = 'STATS'              // lifetime trophies & stats
