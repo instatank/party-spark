@@ -270,3 +270,19 @@ Format + method: `playbook/LEARNING_METHOD.md` in `instatank/time-tracker`.
 - Where else: (pending — answer at next wrap)
 - Quiz question: The app shows "10,080" and the test script insists it should be "10080". Before you change the app, what do you check, and why might the test be the one that's wrong?
 - Internalized: no
+
+### 2026-12-19 — Three months of finished 5 Alive work sat on a branch nobody remembered
+- What happened: asked to grow 5 Alive's Easy deck, I listed the remote branches only to check for clashes with a parallel session, and found `claude/5-alive-database-expansion-tfr138`: a September session had already grown 5 Alive from 751 to 1,673 categories, built two new decks, cleaned 41 duplicates out of Hard, written a CI test, and wrapped with two LEARNINGS cards. None of it was ever merged, so none of it existed as far as the app, CLAUDE.md or LEARNINGS knew. The founder didn't remember it either. Without that clash check I would have written a second 5 Alive expansion on top of a forgotten first one, and if the old branch had ever been merged after mine, the two would have conflicted line by line. It ended up shipped as a "Testing" section so the founder could judge it on the live app.
+- Concept: an unmerged branch is invisible inventory. Work isn't "done" when it's written, or even when a session wraps; it's done when it's merged or deliberately thrown away. Anything in between quietly goes stale, and nobody's records (the code, the notes, the founder's memory) include it. That's why a session should end with its branch merged or explicitly marked as parked, and why "what's already on a branch?" belongs at the start of any content task.
+- In my words: (pending — answer at next wrap)
+- Where else: (pending — answer at next wrap)
+- Quiz question: A session finishes a feature, wraps, and the branch is never merged. Three months later, who knows that work exists, and what's the cheap check that would have found it before starting over?
+- Internalized: no
+
+### 2026-12-19 — Wrote 11 categories that broke a rule the founder had already stated
+- What happened: the founder's first message said to keep 5 Alive "generic" and lean only lightly toward his nephew's interests. My first batch of 177 Easy categories still included short closed lists: Santa's reindeer (nine answers, most people know three), Avengers, Roald Dahl books, Toy Story / Shrek / Simpsons characters, Football positions. In the next message he restated the rule more sharply ("broad-based… generic rather than too specific"), and I cut 11 and moved 18 to the new Holidays deck. It cost a second pass, not a bug, but the rule was in his first message and I applied it loosely.
+- Concept: for content, the design rule is the spec. "Easy to answer" was the wrong test; this game's test is "far more than five answers, so it never feels like a quiz with a right list". When the founder states a taste rule, turn it into a concrete test you can apply to every item before writing, not something to judge by feel afterwards. It's now written into CLAUDE.md's 5 Alive row so the next session starts with it.
+- In my words: (pending — answer at next wrap)
+- Where else: (pending — answer at next wrap)
+- Quiz question: For 5 Alive, is "Santa's reindeer" a good Easy category? Say why or why not using the game's design rule, in one sentence.
+- Internalized: no
