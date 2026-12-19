@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, use } from 'react';
 import { ScreenHeader, Button } from '../ui/Layout';
-import { Timer, ChevronRight, Plus, Zap, ArrowRight, Minus, Flame, Share2 } from 'lucide-react';
+import { Timer, ChevronRight, Plus, Zap, ArrowRight, Minus, Flame, Share2, Gift, Sparkles, Smile, Layers, Brain } from 'lucide-react';
 import TeamRosterRow from '../ui/TeamRosterRow';
 import EndScreen from '../ui/EndScreen';
 import type { LucideIcon } from 'lucide-react';
@@ -23,10 +23,13 @@ interface Props {
     onExit: () => void;
 }
 
-type Difficulty = 'easy' | 'hard' | 'spicy';
+type Difficulty = 'easy' | 'holidays' | 'hard' | 'spicy'
+    // Testing section: the September 2026 batch, live so it can be judged on a
+    // real phone before any of it is merged into the decks above.
+    | 'desi' | 'kids' | 'easy_extras' | 'hard_extras' | 'social_extras';
 type Mode = 'named' | 'just_play';
 type GameState =
-    | 'CATEGORY_SELECT'  // pick Easy / Hard
+    | 'CATEGORY_SELECT'  // pick a deck (Easy / Holidays / Hard / Social)
     | 'SETUP'            // player names OR Just Play
     | 'PASS'             // "Pass to <player>" gate (named mode only)
     | 'PLAYING'          // category shown + timer running (auto-starts on entry — no Start button)
@@ -52,10 +55,16 @@ const CATEGORIES_PER_GAME = TOTAL_ROUNDS;
 
 // Tile metadata for the CATEGORY_SELECT slim-row screen. Colors are inline
 // hex (not Tailwind classes) so they can drive the left-accent bar + icon.
-const DIFFICULTY_TILES: { id: Difficulty; title: string; tagline: string; color: string; Icon: LucideIcon; adult?: boolean }[] = [
+const DIFFICULTY_TILES: { id: Difficulty; title: string; tagline: string; color: string; Icon: LucideIcon; adult?: boolean; test?: boolean }[] = [
     { id: 'easy',  title: 'Easy',  tagline: 'Broad categories — everyone can play.',       color: '#10B981', Icon: Timer },
+    { id: 'holidays', title: 'Holidays', tagline: 'Christmas, London, football & heroes.', color: '#F59E0B', Icon: Gift },
     { id: 'hard',  title: 'Hard',  tagline: 'Specialist territory. Brains required.',      color: '#E11D48', Icon: Timer },
     { id: 'spicy', title: 'Social', tagline: 'After dark · dating, drinks, drama · 18+',    color: '#BE185D', Icon: Flame, adult: true },
+    { id: 'desi',          title: 'Desi',          tagline: 'India: food, films, cricket, shaadi.',  color: '#F97316', Icon: Sparkles, test: true },
+    { id: 'kids',          title: 'Kids',          tagline: 'Young kids: nothing they can\'t name.', color: '#0EA5E9', Icon: Smile, test: true },
+    { id: 'easy_extras',   title: 'Easy extras',   tagline: 'More everyday categories.',             color: '#10B981', Icon: Layers, test: true },
+    { id: 'hard_extras',   title: 'Hard extras',   tagline: 'Word games, trivia, places.',           color: '#E11D48', Icon: Brain, test: true },
+    { id: 'social_extras', title: 'Social extras', tagline: 'More after-dark prompts · 18+',         color: '#BE185D', Icon: Flame, adult: true, test: true },
 ];
 
 // Static color map for the live timer — green → amber → red as seconds drain.
@@ -293,6 +302,31 @@ export const FiveAliveGame: React.FC<Props> = ({ onExit }) => {
     // RENDER
     // =======================================================================
 
+    // One deck tile; the picker renders the main decks, then the testing ones.
+    const renderTile = (t: typeof DIFFICULTY_TILES[number]) => {
+        const Icon = t.Icon;
+        return (
+        <button
+            key={t.id}
+            onClick={() => handlePickDifficulty(t.id)}
+            className="group relative w-full text-left transition-all duration-200 active:scale-[0.99] cursor-pointer"
+        >
+            <div className="relative bg-surface-alt backdrop-blur-sm border border-divider hover:bg-app-tint hover:border-ink-soft/40 rounded-xl py-3 px-4 transition-colors overflow-hidden">
+                <span className="absolute left-0 top-3 bottom-3 w-[3px] rounded-[2px]" style={{ background: t.color }} />
+                <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/3 h-[2px]" style={{ background: t.color }} />
+                <div className="flex items-center gap-3">
+                    <span className="flex-shrink-0" style={{ color: t.color }}><Icon size={16} /></span>
+                    <div className="flex-1 min-w-0">
+                        <h3 className="text-base font-bold text-ink leading-tight">{t.title}</h3>
+                        <p className="text-xs text-muted leading-snug truncate">{t.tagline}</p>
+                    </div>
+                    <ChevronRight size={16} className="text-muted group-hover:text-ink transition-colors flex-shrink-0" />
+                </div>
+            </div>
+        </button>
+        );
+    };
+
     // ---- CATEGORY_SELECT (difficulty picker — comes after the player screen) ----
     if (gameState === 'CATEGORY_SELECT') {
         return (
@@ -303,29 +337,9 @@ export const FiveAliveGame: React.FC<Props> = ({ onExit }) => {
                 </div>
                 <div className="flex-1 overflow-y-auto pb-8">
                     <div className="grid gap-3 max-w-[340px] mx-auto w-full">
-                        {DIFFICULTY_TILES.map(t => {
-                            const Icon = t.Icon;
-                            return (
-                            <button
-                                key={t.id}
-                                onClick={() => handlePickDifficulty(t.id)}
-                                className="group relative w-full text-left transition-all duration-200 active:scale-[0.99] cursor-pointer"
-                            >
-                                <div className="relative bg-surface-alt backdrop-blur-sm border border-divider hover:bg-app-tint hover:border-ink-soft/40 rounded-xl py-3 px-4 transition-colors overflow-hidden">
-                                    <span className="absolute left-0 top-3 bottom-3 w-[3px] rounded-[2px]" style={{ background: t.color }} />
-                                    <span className="absolute bottom-0 left-1/2 -translate-x-1/2 w-1/3 h-[2px]" style={{ background: t.color }} />
-                                    <div className="flex items-center gap-3">
-                                        <span className="flex-shrink-0" style={{ color: t.color }}><Icon size={16} /></span>
-                                        <div className="flex-1 min-w-0">
-                                            <h3 className="text-base font-bold text-ink leading-tight">{t.title}</h3>
-                                            <p className="text-xs text-muted leading-snug truncate">{t.tagline}</p>
-                                        </div>
-                                        <ChevronRight size={16} className="text-muted group-hover:text-ink transition-colors flex-shrink-0" />
-                                    </div>
-                                </div>
-                            </button>
-                            );
-                        })}
+                        {DIFFICULTY_TILES.filter(t => !t.test).map(renderTile)}
+                        <p className="text-[11px] font-semibold uppercase tracking-wider text-muted text-center mt-4">Testing · the September batch</p>
+                        {DIFFICULTY_TILES.filter(t => t.test).map(renderTile)}
                     </div>
                 </div>
                 {showPinGate && (
