@@ -286,3 +286,11 @@ Format + method: `playbook/LEARNING_METHOD.md` in `instatank/time-tracker`.
 - Where else: (pending — answer at next wrap)
 - Quiz question: For 5 Alive, is "Santa's reindeer" a good Easy category? Say why or why not using the game's design rule, in one sentence.
 - Internalized: no
+
+### 2026-12-19 — A find-and-replace that matched nothing reported success
+- What happened: while building Riddle Me This, an earlier script had re-saved `riddles.json` with different line breaks. A later one-line find-and-replace (`sed`) aimed at the old layout matched nothing, changed nothing, and still exited "OK". The very next test run failed on exactly the thing the edit was supposed to fix, which is the only reason it was caught within seconds rather than shipping. (Positive note: the 2026-08-16 "copy the existing drive" card fired this time. The new drive was built from `drive-would-you-rather.mjs` with puppeteer and worked first run.)
+- Concept: "the command didn't complain" is not "the change happened". A text substitution that finds no match is a silent no-op by design, so any automated edit needs a check that the target was actually there (count the matches, or re-run the test that motivated the edit). The edit scripts that assert `count == 1` before replacing never had this problem.
+- In my words: (pending — answer at next wrap)
+- Where else: (pending — answer at next wrap)
+- Quiz question: You run a find-and-replace across a file and it finishes with no error. What can you still not conclude, and what one-step check tells you?
+- Internalized: no
