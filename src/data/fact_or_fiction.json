@@ -1,6 +1,614 @@
 {
   "categories": [
     {
+      "id": "christmas",
+      "name": "Christmas",
+      "questions": [
+        {
+          "id": "xm1",
+          "difficultyLevel": 1,
+          "text": "Rudolph the reindeer is famous for his shiny blue nose.",
+          "isFact": false,
+          "explanation": "It's red, and so bright it lights the way for the sleigh."
+        },
+        {
+          "id": "xm2",
+          "difficultyLevel": 1,
+          "text": "In Australia, Christmas falls in the summer.",
+          "isFact": true,
+          "explanation": "December is midsummer there, so plenty of people head to the beach."
+        },
+        {
+          "id": "xm3",
+          "difficultyLevel": 1,
+          "text": "Boxing Day is the day before Christmas Day.",
+          "isFact": false,
+          "explanation": "It's the day after, 26 December."
+        },
+        {
+          "id": "xm4",
+          "difficultyLevel": 1,
+          "text": "Christmas trees are usually evergreen trees.",
+          "isFact": true,
+          "explanation": "Firs, spruces and pines keep their needles all winter."
+        },
+        {
+          "id": "xm5",
+          "difficultyLevel": 1,
+          "text": "Mince pies today are usually filled with minced beef.",
+          "isFact": false,
+          "explanation": "They're filled with dried fruit and spices, though they did once contain meat."
+        },
+        {
+          "id": "xm6",
+          "difficultyLevel": 1,
+          "text": "In Home Alone, Kevin's family fly off on holiday without him.",
+          "isFact": true,
+          "explanation": "They're on the way to Paris when his mum realises."
+        },
+        {
+          "id": "xm7",
+          "difficultyLevel": 1,
+          "text": "Wild penguins live at the North Pole.",
+          "isFact": false,
+          "explanation": "Nearly all wild penguins live in the southern half of the world."
+        },
+        {
+          "id": "xm8",
+          "difficultyLevel": 1,
+          "text": "Snowflakes are made of ice.",
+          "isFact": true,
+          "explanation": "Each one is a tiny ice crystal, or a clump of them."
+        },
+        {
+          "id": "xm9",
+          "difficultyLevel": 1,
+          "text": "In Frozen, the snowman is called Sven.",
+          "isFact": false,
+          "explanation": "The snowman is Olaf. Sven is the reindeer."
+        },
+        {
+          "id": "xm10",
+          "difficultyLevel": 1,
+          "text": "Santa's sleigh is pulled by a team of huskies.",
+          "isFact": false,
+          "explanation": "Reindeer, of course."
+        },
+        {
+          "id": "xm11",
+          "difficultyLevel": 1,
+          "text": "In the films, the Grinch is green.",
+          "isFact": true,
+          "explanation": "Green and furry, with a heart two sizes too small."
+        },
+        {
+          "id": "xm12",
+          "difficultyLevel": 1,
+          "text": "People traditionally kiss under the mistletoe.",
+          "isFact": true,
+          "explanation": "The custom became popular in Britain in the 1700s and 1800s."
+        },
+        {
+          "id": "xm13",
+          "difficultyLevel": 2,
+          "text": "Ebenezer Scrooge is famous for saying 'Bah! Humbug!'",
+          "isFact": true,
+          "explanation": "It's his answer to anyone who wishes him a merry Christmas."
+        },
+        {
+          "id": "xm14",
+          "difficultyLevel": 2,
+          "text": "The Three Wise Men brought gold, frankincense and chocolate.",
+          "isFact": false,
+          "explanation": "Gold, frankincense and myrrh."
+        },
+        {
+          "id": "xm15",
+          "difficultyLevel": 2,
+          "text": "A Christmas pudding is often set on fire before it's served.",
+          "isFact": true,
+          "explanation": "Warm brandy is poured over it and lit, which burns with a blue flame."
+        },
+        {
+          "id": "xm16",
+          "difficultyLevel": 2,
+          "text": "In the Bible, Jesus is born in Rome.",
+          "isFact": false,
+          "explanation": "He's born in Bethlehem."
+        },
+        {
+          "id": "xm17",
+          "difficultyLevel": 2,
+          "text": "In 'The Twelve Days of Christmas', the first gift is a partridge.",
+          "isFact": true,
+          "explanation": "A partridge in a pear tree, to be exact."
+        },
+        {
+          "id": "xm18",
+          "difficultyLevel": 2,
+          "text": "In A Christmas Carol, Scrooge is visited by just one ghost.",
+          "isFact": false,
+          "explanation": "Four: Jacob Marley, then the ghosts of Christmas Past, Present and Yet to Come."
+        },
+        {
+          "id": "xm19",
+          "difficultyLevel": 2,
+          "text": "In Frozen, Olaf the snowman dreams about summer.",
+          "isFact": true,
+          "explanation": "He sings a whole song about it, without knowing what heat does to snow."
+        },
+        {
+          "id": "xm20",
+          "difficultyLevel": 2,
+          "text": "An advent calendar traditionally counts down to New Year's Day.",
+          "isFact": false,
+          "explanation": "It counts down to Christmas."
+        },
+        {
+          "id": "xm21",
+          "difficultyLevel": 2,
+          "text": "In The Snowman, the snowman takes the boy flying.",
+          "isFact": true,
+          "explanation": "They fly north to 'Walking in the Air'."
+        },
+        {
+          "id": "xm22",
+          "difficultyLevel": 2,
+          "text": "Home Alone 2 is set in London.",
+          "isFact": false,
+          "explanation": "Kevin gets lost in New York."
+        },
+        {
+          "id": "xm23",
+          "difficultyLevel": 3,
+          "text": "In Elf, Buddy says syrup is one of the main food groups.",
+          "isFact": true,
+          "explanation": "Along with candy, candy canes and candy corns."
+        },
+        {
+          "id": "xm24",
+          "difficultyLevel": 3,
+          "text": "Claustrophobia is the fear of Santa Claus.",
+          "isFact": false,
+          "explanation": "It's the fear of small, enclosed spaces. Like chimneys."
+        },
+        {
+          "id": "xm25",
+          "difficultyLevel": 3,
+          "text": "'Last Christmas' is a song by Wham!",
+          "isFact": true,
+          "explanation": "George Michael wrote it, and it came out in 1984."
+        },
+        {
+          "id": "xm26",
+          "difficultyLevel": 3,
+          "text": "Turkeys, the birds, originally came from Turkey.",
+          "isFact": false,
+          "explanation": "They come from North and Central America."
+        },
+        {
+          "id": "xm27",
+          "difficultyLevel": 3,
+          "text": "Santa has reindeer called Comet and Cupid.",
+          "isFact": true,
+          "explanation": "Along with Dasher, Dancer, Prancer, Vixen, Donner and Blitzen."
+        },
+        {
+          "id": "xm28",
+          "difficultyLevel": 3,
+          "text": "A typical snowflake has eight arms.",
+          "isFact": false,
+          "explanation": "Six. Water molecules freeze into a six-sided pattern."
+        },
+        {
+          "id": "xm29",
+          "difficultyLevel": 3,
+          "text": "In the first Home Alone, Kevin is eight years old.",
+          "isFact": true,
+          "explanation": "He mentions it more than once."
+        },
+        {
+          "id": "xm30",
+          "difficultyLevel": 3,
+          "text": "Holly berries are a safe snack for people.",
+          "isFact": false,
+          "explanation": "They're poisonous to us, though birds eat them happily."
+        },
+        {
+          "id": "xm31",
+          "difficultyLevel": 3,
+          "text": "Brussels sprouts are named after the capital of Belgium.",
+          "isFact": true,
+          "explanation": "They were widely grown around Brussels centuries ago."
+        },
+        {
+          "id": "xm32",
+          "difficultyLevel": 3,
+          "text": "'The Twelve Days of Christmas' ends with twelve lords a-leaping.",
+          "isFact": false,
+          "explanation": "Twelve drummers drumming. There are only ten lords."
+        },
+        {
+          "id": "xm33",
+          "difficultyLevel": 4,
+          "text": "'Jingle Bells' never mentions the word Christmas.",
+          "isFact": true,
+          "explanation": "It's all about racing through the snow in a sleigh."
+        },
+        {
+          "id": "xm34",
+          "difficultyLevel": 4,
+          "text": "In the song, Frosty the Snowman has a carrot for a nose.",
+          "isFact": false,
+          "explanation": "He has a button nose, and two eyes made out of coal."
+        },
+        {
+          "id": "xm35",
+          "difficultyLevel": 4,
+          "text": "Female reindeer grow antlers.",
+          "isFact": true,
+          "explanation": "Reindeer are the only deer where the females normally do."
+        },
+        {
+          "id": "xm36",
+          "difficultyLevel": 4,
+          "text": "The Grinch was created by Roald Dahl.",
+          "isFact": false,
+          "explanation": "He was created by Dr. Seuss, in a book from 1957."
+        },
+        {
+          "id": "xm37",
+          "difficultyLevel": 4,
+          "text": "There is a real place called Christmas Island.",
+          "isFact": true,
+          "explanation": "It's in the Indian Ocean and famous for its millions of red crabs."
+        },
+        {
+          "id": "xm38",
+          "difficultyLevel": 4,
+          "text": "Panettone is a Christmas cake from Spain.",
+          "isFact": false,
+          "explanation": "It's Italian, and comes from Milan."
+        },
+        {
+          "id": "xm39",
+          "difficultyLevel": 4,
+          "text": "Santa has his own postcode in Canada: H0H 0H0.",
+          "isFact": true,
+          "explanation": "Volunteers help answer the letters children send there."
+        },
+        {
+          "id": "xm40",
+          "difficultyLevel": 4,
+          "text": "Boxing Day is named after boxing matches.",
+          "isFact": false,
+          "explanation": "It most likely comes from the 'Christmas boxes' given to workers and the poor."
+        },
+        {
+          "id": "xm41",
+          "difficultyLevel": 5,
+          "text": "The big Christmas tree in Trafalgar Square is a gift from Norway.",
+          "isFact": true,
+          "explanation": "Oslo has sent one since 1947 to say thank you for Britain's help in the war."
+        },
+        {
+          "id": "xm42",
+          "difficultyLevel": 5,
+          "text": "Rudolph appears in the poem ''Twas the Night Before Christmas'.",
+          "isFact": false,
+          "explanation": "The poem is from 1823. Rudolph wasn't invented until 1939."
+        },
+        {
+          "id": "xm43",
+          "difficultyLevel": 5,
+          "text": "Eating KFC at Christmas is a popular tradition in Japan.",
+          "isFact": true,
+          "explanation": "An advert in the 1970s started it, and people order weeks ahead."
+        },
+        {
+          "id": "xm44",
+          "difficultyLevel": 5,
+          "text": "Kermit the Frog plays Scrooge in The Muppet Christmas Carol.",
+          "isFact": false,
+          "explanation": "Michael Caine is Scrooge. Kermit plays Bob Cratchit."
+        },
+        {
+          "id": "xm45",
+          "difficultyLevel": 5,
+          "text": "Reindeer and caribou are the same species.",
+          "isFact": true,
+          "explanation": "In North America, wild reindeer are called caribou."
+        },
+        {
+          "id": "xm46",
+          "difficultyLevel": 5,
+          "text": "Christmas crackers were invented in Australia.",
+          "isFact": false,
+          "explanation": "Tom Smith, a London sweet maker, invented them in the 1840s."
+        },
+        {
+          "id": "xm47",
+          "difficultyLevel": 5,
+          "text": "Bing Crosby's 'White Christmas' is the world's best-selling single.",
+          "isFact": true,
+          "explanation": "Guinness World Records estimates over 50 million copies."
+        },
+        {
+          "id": "xm48",
+          "difficultyLevel": 5,
+          "text": "A Christmas Carol was written by William Shakespeare.",
+          "isFact": false,
+          "explanation": "Charles Dickens wrote it. It was published in 1843."
+        },
+        {
+          "id": "xm49",
+          "difficultyLevel": 6,
+          "text": "Reindeer's eyes change colour between summer and winter.",
+          "isFact": true,
+          "explanation": "The layer behind the eye goes from gold to blue, helping them see in the dark."
+        },
+        {
+          "id": "xm50",
+          "difficultyLevel": 6,
+          "text": "The 'X' in Xmas was invented by modern advertisers.",
+          "isFact": false,
+          "explanation": "X is the Greek letter chi, short for 'Christ', and has been used for centuries."
+        },
+        {
+          "id": "xm51",
+          "difficultyLevel": 6,
+          "text": "Christmas celebrations were once banned in England.",
+          "isFact": true,
+          "explanation": "Parliament banned them in the 1640s, and the ban lasted until 1660."
+        },
+        {
+          "id": "xm52",
+          "difficultyLevel": 6,
+          "text": "The music for The Nutcracker was written by Mozart.",
+          "isFact": false,
+          "explanation": "Tchaikovsky wrote it, and it was first performed in 1892."
+        },
+        {
+          "id": "xm53",
+          "difficultyLevel": 6,
+          "text": "'Silent Night' was first written in German.",
+          "isFact": true,
+          "explanation": "It's 'Stille Nacht', first sung in Austria in 1818."
+        },
+        {
+          "id": "xm54",
+          "difficultyLevel": 6,
+          "text": "Tiny Tim is Scrooge's nephew.",
+          "isFact": false,
+          "explanation": "He's Bob Cratchit's son. Scrooge's nephew is called Fred."
+        },
+        {
+          "id": "xm55",
+          "difficultyLevel": 6,
+          "text": "Snowflakes are actually clear, not white.",
+          "isFact": true,
+          "explanation": "They look white because the ice scatters light in every direction."
+        },
+        {
+          "id": "xm56",
+          "difficultyLevel": 6,
+          "text": "A typical Christmas tree takes about one year to grow.",
+          "isFact": false,
+          "explanation": "It usually takes seven years or more to reach living-room height."
+        },
+        {
+          "id": "xm57",
+          "difficultyLevel": 7,
+          "text": "The first text message ever sent said 'Merry Christmas'.",
+          "isFact": true,
+          "explanation": "It was sent in Britain in December 1992."
+        },
+        {
+          "id": "xm58",
+          "difficultyLevel": 7,
+          "text": "The gangster film Kevin watches in Home Alone is a real old movie.",
+          "isFact": false,
+          "explanation": "'Angels with Filthy Souls' was made up and shot just for Home Alone."
+        },
+        {
+          "id": "xm59",
+          "difficultyLevel": 7,
+          "text": "In Italy, a kind witch called La Befana brings children presents.",
+          "isFact": true,
+          "explanation": "She arrives on her broomstick on the night of 5 January."
+        },
+        {
+          "id": "xm60",
+          "difficultyLevel": 7,
+          "text": "The Bible says there were exactly three wise men.",
+          "isFact": false,
+          "explanation": "It lists three gifts but never says how many wise men there were."
+        },
+        {
+          "id": "xm61",
+          "difficultyLevel": 7,
+          "text": "Tinsel was once made with real silver.",
+          "isFact": true,
+          "explanation": "It was made from thin strips of silver in Germany centuries ago."
+        },
+        {
+          "id": "xm62",
+          "difficultyLevel": 7,
+          "text": "All robins leave Britain for the winter.",
+          "isFact": false,
+          "explanation": "Most stay all year round, and even sing through the winter."
+        },
+        {
+          "id": "xm63",
+          "difficultyLevel": 7,
+          "text": "The director of Elf also directed Iron Man.",
+          "isFact": true,
+          "explanation": "Jon Favreau made both. He's also the doctor in Elf."
+        },
+        {
+          "id": "xm64",
+          "difficultyLevel": 7,
+          "text": "The real Saint Nicholas came from Lapland.",
+          "isFact": false,
+          "explanation": "He was a bishop in Myra, in what is now Turkey."
+        },
+        {
+          "id": "xm65",
+          "difficultyLevel": 8,
+          "text": "'Jingle Bells' was played by astronauts in space.",
+          "isFact": true,
+          "explanation": "The Gemini 6 crew played it on harmonica and bells in December 1965."
+        },
+        {
+          "id": "xm66",
+          "difficultyLevel": 8,
+          "text": "Christmas Day is a national public holiday in Japan.",
+          "isFact": false,
+          "explanation": "It's a normal working day, though people still celebrate."
+        },
+        {
+          "id": "xm67",
+          "difficultyLevel": 8,
+          "text": "Sweden's giant straw Christmas goat keeps getting burned down.",
+          "isFact": true,
+          "explanation": "The Gävle goat has been destroyed dozens of times since 1966."
+        },
+        {
+          "id": "xm68",
+          "difficultyLevel": 8,
+          "text": "Prince Albert put up Britain's very first Christmas tree.",
+          "isFact": false,
+          "explanation": "Queen Charlotte had one in 1800. Albert and Victoria made them popular."
+        },
+        {
+          "id": "xm69",
+          "difficultyLevel": 8,
+          "text": "William the Conqueror was crowned on Christmas Day.",
+          "isFact": true,
+          "explanation": "It was in Westminster Abbey in 1066."
+        },
+        {
+          "id": "xm70",
+          "difficultyLevel": 8,
+          "text": "The red parts of a poinsettia are its petals.",
+          "isFact": false,
+          "explanation": "They're coloured leaves. The real flowers are the tiny yellow bits in the middle."
+        },
+        {
+          "id": "xm71",
+          "difficultyLevel": 8,
+          "text": "In Caracas, Venezuela, people roller-skate to church at Christmas.",
+          "isFact": true,
+          "explanation": "Streets are closed to cars in the early morning so they can."
+        },
+        {
+          "id": "xm72",
+          "difficultyLevel": 8,
+          "text": "Elvis Presley wrote 'White Christmas'.",
+          "isFact": false,
+          "explanation": "Irving Berlin wrote it, years before Elvis recorded his version."
+        },
+        {
+          "id": "xm73",
+          "difficultyLevel": 9,
+          "text": "Add up every gift in 'The Twelve Days of Christmas' and you get 364.",
+          "isFact": true,
+          "explanation": "That's one for every day of the year except one."
+        },
+        {
+          "id": "xm74",
+          "difficultyLevel": 9,
+          "text": "Queen Elizabeth II gave the first royal Christmas broadcast.",
+          "isFact": false,
+          "explanation": "Her grandfather, George V, gave it on the radio in 1932."
+        },
+        {
+          "id": "xm75",
+          "difficultyLevel": 9,
+          "text": "Brenda Lee was 13 when she recorded 'Rockin' Around the Christmas Tree'.",
+          "isFact": true,
+          "explanation": "She recorded it in 1958. It reached number one in the US 65 years later."
+        },
+        {
+          "id": "xm76",
+          "difficultyLevel": 9,
+          "text": "It has never snowed in the Sahara Desert.",
+          "isFact": false,
+          "explanation": "It has, several times, including in the Algerian town of Aïn Séfra."
+        },
+        {
+          "id": "xm77",
+          "difficultyLevel": 9,
+          "text": "Victorian postmen were nicknamed 'robins'.",
+          "isFact": true,
+          "explanation": "It was because of their red uniforms, and may be why robins are on Christmas cards."
+        },
+        {
+          "id": "xm78",
+          "difficultyLevel": 9,
+          "text": "Charles Dickens took six years to write A Christmas Carol.",
+          "isFact": false,
+          "explanation": "He finished it in about six weeks."
+        },
+        {
+          "id": "xm79",
+          "difficultyLevel": 9,
+          "text": "Finland's name for Santa, Joulupukki, means 'Christmas goat'.",
+          "isFact": true,
+          "explanation": "It comes from an old tradition of people dressing up as goats."
+        },
+        {
+          "id": "xm80",
+          "difficultyLevel": 9,
+          "text": "Aled Jones sang 'Walking in the Air' in The Snowman film.",
+          "isFact": false,
+          "explanation": "It was Peter Auty. Aled Jones had the hit single three years later."
+        },
+        {
+          "id": "xm81",
+          "difficultyLevel": 10,
+          "text": "In Catalonia, children hit a log with sticks until it 'poops' presents.",
+          "isFact": true,
+          "explanation": "It's called the Tió de Nadal, and it wears a little red hat."
+        },
+        {
+          "id": "xm82",
+          "difficultyLevel": 10,
+          "text": "Good King Wenceslas was a king during his lifetime.",
+          "isFact": false,
+          "explanation": "He was a duke in Bohemia. The title of king came after his death."
+        },
+        {
+          "id": "xm83",
+          "difficultyLevel": 10,
+          "text": "The tallest snowperson on record stood over 30 metres high.",
+          "isFact": true,
+          "explanation": "Olympia, built in Bethel, Maine, in 2008, was about 37 metres tall."
+        },
+        {
+          "id": "xm84",
+          "difficultyLevel": 10,
+          "text": "Handel's Messiah was first performed at Christmas in London.",
+          "isFact": false,
+          "explanation": "It was first performed in Dublin, in April 1742."
+        },
+        {
+          "id": "xm85",
+          "difficultyLevel": 10,
+          "text": "Christmas Day only became a public holiday in Scotland in 1958.",
+          "isFact": true,
+          "explanation": "For centuries, New Year was the bigger celebration there."
+        },
+        {
+          "id": "xm86",
+          "difficultyLevel": 10,
+          "text": "'I Wish It Could Be Christmas Everyday' was a UK Christmas number one.",
+          "isFact": false,
+          "explanation": "Slade's 'Merry Xmas Everybody' beat it to the top in 1973."
+        }
+      ]
+    },
+    {
       "id": "sports",
       "name": "Sports",
       "questions": [

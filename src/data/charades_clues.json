@@ -7,7 +7,8 @@
   "PHRASE": "Saying",
   "PERSON": "Person",
   "JOB": "Job",
-  "ANIMAL": "Animal"
+  "ANIMAL": "Animal",
+  "SONG": "Song"
  },
  "packs": [
   {
@@ -2703,6 +2704,649 @@
     },
     {
      "t": "Sharing one umbrella between three people in monsoon rain",
+     "k": "SITUATION"
+    }
+   ]
+  },
+  {
+   "id": "christmas",
+   "name": "Christmas",
+   "description": "Festive films, songs and disasters.",
+   "clues": [
+    {
+     "t": "Home Alone",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Elf",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Polar Express",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Grinch",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Nightmare Before Christmas",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Miracle on 34th Street",
+     "k": "MOVIE"
+    },
+    {
+     "t": "It's a Wonderful Life",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Muppet Christmas Carol",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Snowman",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Arthur Christmas",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Nativity!",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Santa Clause",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Jingle All the Way",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Frozen",
+     "k": "MOVIE"
+    },
+    {
+     "t": "White Christmas",
+     "k": "MOVIE"
+    },
+    {
+     "t": "A Christmas Carol",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Klaus",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Holiday",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Gremlins",
+     "k": "MOVIE"
+    },
+    {
+     "t": "The Christmas Chronicles",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Edward Scissorhands",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Home Alone 2: Lost in New York",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Deck the Halls",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Fred Claus",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Jack Frost",
+     "k": "MOVIE"
+    },
+    {
+     "t": "Jingle Bells",
+     "k": "SONG"
+    },
+    {
+     "t": "Rudolph the Red-Nosed Reindeer",
+     "k": "SONG"
+    },
+    {
+     "t": "Frosty the Snowman",
+     "k": "SONG"
+    },
+    {
+     "t": "All I Want for Christmas Is You",
+     "k": "SONG"
+    },
+    {
+     "t": "Last Christmas",
+     "k": "SONG"
+    },
+    {
+     "t": "Silent Night",
+     "k": "SONG"
+    },
+    {
+     "t": "We Three Kings",
+     "k": "SONG"
+    },
+    {
+     "t": "The Twelve Days of Christmas",
+     "k": "SONG"
+    },
+    {
+     "t": "Rockin' Around the Christmas Tree",
+     "k": "SONG"
+    },
+    {
+     "t": "I Saw Mommy Kissing Santa Claus",
+     "k": "SONG"
+    },
+    {
+     "t": "Santa Claus Is Comin' to Town",
+     "k": "SONG"
+    },
+    {
+     "t": "Let It Snow",
+     "k": "SONG"
+    },
+    {
+     "t": "Walking in the Air",
+     "k": "SONG"
+    },
+    {
+     "t": "Little Drummer Boy",
+     "k": "SONG"
+    },
+    {
+     "t": "Away in a Manger",
+     "k": "SONG"
+    },
+    {
+     "t": "While Shepherds Watched Their Flocks",
+     "k": "SONG"
+    },
+    {
+     "t": "Ding Dong Merrily on High",
+     "k": "SONG"
+    },
+    {
+     "t": "The Holly and the Ivy",
+     "k": "SONG"
+    },
+    {
+     "t": "Driving Home for Christmas",
+     "k": "SONG"
+    },
+    {
+     "t": "Winter Wonderland",
+     "k": "SONG"
+    },
+    {
+     "t": "We Wish You a Merry Christmas",
+     "k": "SONG"
+    },
+    {
+     "t": "Do They Know It's Christmas?",
+     "k": "SONG"
+    },
+    {
+     "t": "I Wish It Could Be Christmas Everyday",
+     "k": "SONG"
+    },
+    {
+     "t": "Jingle Bell Rock",
+     "k": "SONG"
+    },
+    {
+     "t": "Santa Baby",
+     "k": "SONG"
+    },
+    {
+     "t": "Baby, It's Cold Outside",
+     "k": "SONG"
+    },
+    {
+     "t": "Do You Want to Build a Snowman?",
+     "k": "SONG"
+    },
+    {
+     "t": "Good King Wenceslas",
+     "k": "SONG"
+    },
+    {
+     "t": "Father Christmas",
+     "k": "PERSON"
+    },
+    {
+     "t": "Mrs Claus",
+     "k": "PERSON"
+    },
+    {
+     "t": "Ebenezer Scrooge",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Ghost of Christmas Past",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Abominable Snowman",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Snow Queen",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Sugar Plum Fairy",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Three Wise Men",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Angel Gabriel",
+     "k": "PERSON"
+    },
+    {
+     "t": "A very bossy head elf",
+     "k": "PERSON"
+    },
+    {
+     "t": "The Gingerbread Man",
+     "k": "PERSON"
+    },
+    {
+     "t": "A panto dame",
+     "k": "PERSON"
+    },
+    {
+     "t": "The back half of a pantomime horse",
+     "k": "PERSON"
+    },
+    {
+     "t": "The King giving his Christmas speech",
+     "k": "PERSON"
+    },
+    {
+     "t": "A reindeer that is scared of flying",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A robin on a frosty branch",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A turkey that knows what day it is",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A penguin sliding on its tummy",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A cat climbing the Christmas tree",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A dog stealing the pigs in blankets",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A very stubborn nativity donkey",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A partridge in a pear tree",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "A polar bear on thin ice",
+     "k": "ANIMAL"
+    },
+    {
+     "t": "An elf working the night shift",
+     "k": "JOB"
+    },
+    {
+     "t": "A shopping centre Santa",
+     "k": "JOB"
+    },
+    {
+     "t": "A Christmas tree seller",
+     "k": "JOB"
+    },
+    {
+     "t": "An overworked present wrapper",
+     "k": "JOB"
+    },
+    {
+     "t": "A carol singer nobody opens the door to",
+     "k": "JOB"
+    },
+    {
+     "t": "A delivery driver on Christmas Eve",
+     "k": "JOB"
+    },
+    {
+     "t": "A snowplough driver",
+     "k": "JOB"
+    },
+    {
+     "t": "A sleigh mechanic",
+     "k": "JOB"
+    },
+    {
+     "t": "A reindeer trainer",
+     "k": "JOB"
+    },
+    {
+     "t": "A Brussels sprout farmer",
+     "k": "JOB"
+    },
+    {
+     "t": "Bah, humbug!",
+     "k": "PHRASE"
+    },
+    {
+     "t": "He's behind you!",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Ho, ho, ho!",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Batteries not included",
+     "k": "PHRASE"
+    },
+    {
+     "t": "It's the thought that counts",
+     "k": "PHRASE"
+    },
+    {
+     "t": "The more the merrier",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Christmas comes but once a year",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Have you been naughty or nice?",
+     "k": "PHRASE"
+    },
+    {
+     "t": "You shouldn't have!",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Did you keep the receipt?",
+     "k": "PHRASE"
+    },
+    {
+     "t": "There's always room for pudding",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Eyes bigger than your belly",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Dashing through the snow",
+     "k": "PHRASE"
+    },
+    {
+     "t": "Untangling the Christmas lights",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Pretending to love a terrible present",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Pulling a cracker and losing",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Wearing a paper hat that is far too small",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Putting the star on top of a wobbly tree",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Dragging a huge Christmas tree through a tiny door",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Wrapping a bicycle",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Losing the end of the sticky tape",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Sneaking downstairs to peek at the presents",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Shaking a present to guess what's inside",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Trying to stay awake to spot Santa",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Eating far too much Christmas dinner",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Falling asleep in front of the telly after lunch",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Carving a turkey with a blunt knife",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Setting the Christmas pudding on fire",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Hiding your sprouts in a napkin",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Building a gingerbread house that keeps collapsing",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Reading out a terrible cracker joke",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Putting on an itchy Christmas jumper",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Stepping barefoot on a new toy",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Having a snowball fight and getting hit in the face",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Making a snow angel",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Sledging down a hill that is much too steep",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Ice skating for the very first time",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Ice skating while holding on to a plastic penguin",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Slipping on an icy pavement and styling it out",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Opening every advent calendar door at once",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Finding someone has eaten your advent chocolate",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Hanging a stocking by the fire",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Leaving a mince pie and a carrot out on Christmas Eve",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Santa trying to squeeze into last year's trousers",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Santa getting his sleigh stuck in traffic",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Santa meeting a very angry guard dog",
+     "k": "SITUATION"
+    },
+    {
+     "t": "A snowman slowly melting",
+     "k": "SITUATION"
+    },
+    {
+     "t": "A snowman trying to drink hot chocolate",
+     "k": "SITUATION"
+    },
+    {
+     "t": "An elf falling into the wrapping machine",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Doing the dishes while everyone else plays games",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Being given socks for the tenth year in a row",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Getting tinsel stuck in the vacuum cleaner",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Forgetting your line in the nativity play",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Conducting a choir that cannot sing",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Posing for a family photo where someone always blinks",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Playing a board game with a sore loser",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Setting up a new toy without reading the instructions",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Last-minute shopping on Christmas Eve",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Fighting over the last roast potato",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Catching the Christmas tree as it falls over",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Opening a present inside a present inside a present",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Burning your tongue on hot chocolate",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Trying to find the one broken bulb on the lights",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Greeting an auntie who pinches your cheeks",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Video calling a grandparent who can't find the camera",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Walking off Christmas dinner in brand-new wellies",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Forgetting to defrost the turkey",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Getting stuck inside a Christmas jumper",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Unwrapping a present very slowly to save the paper",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Realising you forgot to buy someone a present",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Queueing to meet Santa with a crying toddler",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Dancing with a grandparent to a Christmas song",
+     "k": "SITUATION"
+    },
+    {
+     "t": "Riding in a sleigh pulled by very fast reindeer",
      "k": "SITUATION"
     }
    ]

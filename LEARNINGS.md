@@ -294,3 +294,11 @@ Format + method: `playbook/LEARNING_METHOD.md` in `instatank/time-tracker`.
 - Where else: (pending — answer at next wrap)
 - Quiz question: You run a find-and-replace across a file and it finishes with no error. What can you still not conclude, and what one-step check tells you?
 - Internalized: no
+
+### 2026-12-25 — A test script hung because it opened two games in two tabs at once
+- What happened: to save time, the new Christmas test script opened Fact or Fiction and 5 Alive in two tabs of one browser. One passed and the other sat still until it timed out. The app was fine: browsers pause animation in a tab that isn't in front, and both the round timer and the script's own waiting run on that. Running them one after the other fixed it.
+- Concept: a background tab is not a running tab. Anything driven by animation frames stops when the tab is hidden, so tests that run side by side need separate browsers, not separate tabs.
+- In my words: (pending — answer at next wrap)
+- Where else: (pending — answer at next wrap)
+- Quiz question: Two games are open in two tabs and one test freezes. Why might the game itself be fine?
+- Internalized: no

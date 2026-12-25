@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import raw from '../src/data/charades_clues.json';
 import {
-    dealClues, packClues, packMenu, MIXED_PACK, MOVIE_PACKS,
+    dealClues, packClues, packMenu, MIXED_PACK, MOVIE_PACKS, CHRISTMAS_PACK,
     type CharadesClueData, type Clue,
 } from '../src/services/charadesClues';
 
@@ -48,10 +48,15 @@ describe('charades_clues.json', () => {
         for (const c of every) expect(Object.keys(data.kinds)).toContain(c.k);
     });
 
+    // One exception: Christmas may reuse a film from a movie pack, because Home
+    // Alone belongs in both. Inside a pack nothing repeats, Christmas included.
     it('never repeats a clue, in a pack or across them', () => {
         const seen = new Map<string, string>();
+        const films = new Set(MOVIE_PACKS.flatMap(id => pack(id).clues.map(c => c.t)));
         for (const p of data.packs) {
+            expect(new Set(p.clues.map(c => c.t.toLowerCase())).size, p.id).toBe(p.clues.length);
             for (const c of p.clues) {
+                if (p.id === CHRISTMAS_PACK && c.k === 'MOVIE' && films.has(c.t)) continue;
                 const key = c.t.toLowerCase().replace(/[.!]+$/, '');
                 expect(seen.has(key), `"${c.t}" is in both ${seen.get(key)} and ${p.id}`).toBe(false);
                 seen.set(key, p.id);
@@ -64,12 +69,13 @@ describe('charades_clues.json', () => {
     });
 
     // The founder asked for exactly these decks: Hollywood, Bollywood, the two
-    // mixed, and one general pack for everything that is not a film. The
+    // mixed, one general pack for everything that is not a film, and
+    // Christmas (added 2026-12-25). The
     // picker (PACK_META in CharadesGame) is keyed by these ids — a new pack
     // without an icon there falls back to the Mixed styling silently.
     it('ships exactly the packs the game has art for', () => {
-        expect(data.packs.map(p => p.id)).toEqual(['hollywood', 'bollywood', 'general']);
-        expect(packMenu(data).map(p => p.id)).toEqual([MIXED_PACK, 'hollywood', 'bollywood', 'general']);
+        expect(data.packs.map(p => p.id)).toEqual(['hollywood', 'bollywood', 'general', CHRISTMAS_PACK]);
+        expect(packMenu(data).map(p => p.id)).toEqual([CHRISTMAS_PACK, MIXED_PACK, 'hollywood', 'bollywood', 'general']);
     });
 
     it('keeps the movie packs to films and the general pack off them', () => {

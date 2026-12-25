@@ -57,7 +57,7 @@ const CATEGORIES_PER_GAME = TOTAL_ROUNDS;
 // hex (not Tailwind classes) so they can drive the left-accent bar + icon.
 const DIFFICULTY_TILES: { id: Difficulty; title: string; tagline: string; color: string; Icon: LucideIcon; adult?: boolean; test?: boolean }[] = [
     { id: 'easy',  title: 'Easy',  tagline: 'Broad categories — everyone can play.',       color: '#10B981', Icon: Timer },
-    { id: 'holidays', title: 'Holidays', tagline: 'Christmas, London, football & heroes.', color: '#F59E0B', Icon: Gift },
+    { id: 'holidays', title: 'Holidays', tagline: 'Christmas, from stockings to snow.', color: '#F59E0B', Icon: Gift },
     { id: 'hard',  title: 'Hard',  tagline: 'Specialist territory. Brains required.',      color: '#E11D48', Icon: Timer },
     { id: 'spicy', title: 'Social', tagline: 'After dark · dating, drinks, drama · 18+',    color: '#BE185D', Icon: Flame, adult: true },
     { id: 'desi',          title: 'Desi',          tagline: 'India: food, films, cricket, shaadi.',  color: '#F97316', Icon: Sparkles, test: true },

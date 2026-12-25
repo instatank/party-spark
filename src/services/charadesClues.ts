@@ -13,7 +13,7 @@
 // for this.
 
 /** Announced to the room before the actor starts. Standard charades practice. */
-export type ClueKind = 'SITUATION' | 'MOVIE' | 'TV' | 'PHRASE' | 'PERSON' | 'JOB' | 'ANIMAL';
+export type ClueKind = 'SITUATION' | 'MOVIE' | 'TV' | 'PHRASE' | 'PERSON' | 'JOB' | 'ANIMAL' | 'SONG';
 
 export interface Clue {
     /** The clue itself. */
@@ -41,24 +41,29 @@ const cluesPromise: Promise<CharadesClueData> = import('../data/charades_clues.j
 export const loadCharadesClues = () => cluesPromise;
 
 /**
- * The decks the picker offers. Only three are stored; `mixed` is the two movie
+ * The decks the picker offers. All but one are stored; `mixed` is the two movie
  * packs combined at deal time, so no film is written down twice (the original
  * deck used to store its mix that way, and shipped every title twice for it).
  */
 export const MIXED_PACK = 'mixed';
 export const MOVIE_PACKS = ['hollywood', 'bollywood'] as const;
 
+/** The seasonal deck. It mixes films, songs and situations on purpose, may repeat
+ *  a Hollywood film (Home Alone belongs in both), and leads the picker. */
+export const CHRISTMAS_PACK = 'christmas';
+
 export const packClues = (data: CharadesClueData, packId: string): Clue[] =>
     packId === MIXED_PACK
         ? data.packs.filter(p => (MOVIE_PACKS as readonly string[]).includes(p.id)).flatMap(p => p.clues)
         : (data.packs.find(p => p.id === packId)?.clues ?? []);
 
-/** Every deck the SETUP screen lists, in order. Mixed leads, as it does on the
- *  original deck's picker. */
+/** Every deck the SETUP screen lists, in order: Christmas, then Mixed, which
+ *  leads the original deck's picker too, then the rest as stored. */
 export const packMenu = (data: CharadesClueData): { id: string; name: string; description: string }[] => [
+    ...data.packs.filter(p => p.id === CHRISTMAS_PACK),
     { id: MIXED_PACK, name: 'Movie Mix', description: 'Hollywood and Bollywood together.' },
-    ...data.packs.map(({ id, name, description }) => ({ id, name, description })),
-];
+    ...data.packs.filter(p => p.id !== CHRISTMAS_PACK),
+].map(({ id, name, description }) => ({ id, name, description }));
 
 /** Deal a batch for one round: shuffled, no repeats, no ordering games. */
 export const dealClues = (pool: readonly Clue[], count: number): Clue[] => {

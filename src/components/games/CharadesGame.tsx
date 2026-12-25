@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, use } from 'react';
 import { Button, ScreenHeader } from '../ui/Layout';
 import {
-    Timer, ThumbsUp, ThumbsDown, ChevronRight, Shuffle, Users, Film, Star, Sparkles, Share2,
+    Timer, ThumbsUp, ThumbsDown, ChevronRight, Shuffle, Users, Film, Star, Sparkles, Share2, Gift,
 } from 'lucide-react';
 import EndScreen from '../ui/EndScreen';
 import { generateCharadesWords } from '../../services/geminiService';
@@ -20,7 +20,7 @@ import { shouldAutoExpandRules } from '../../services/firstPlay';
 import { useCountdown } from '../../hooks/useCountdown';
 import { hapticLight, hapticSuccess, hapticHeavy } from '../../services/haptics';
 import {
-    loadCharadesClues, packClues, dealClues, packMenu, MIXED_PACK,
+    loadCharadesClues, packClues, dealClues, packMenu, MIXED_PACK, CHRISTMAS_PACK,
     type CharadesClueData,
 } from '../../services/charadesClues';
 
@@ -63,11 +63,12 @@ const loadFormat = (): Format => {
 const saveFormat = (f: Format) => { try { localStorage.setItem(FORMAT_KEY, f); } catch { /* private mode */ } };
 
 // Icon + accent per One Clue deck — deliberately the same four colours the
-// Classic picker uses, since they are the same four decks. Names and blurbs
+// Classic picker uses for the four decks they share; Christmas has its own. Names and blurbs
 // come from the JSON so the two can't drift; only presentation lives here (and
 // the hex goes through an inline style, so the Tailwind v4 JIT gotcha doesn't
 // apply).
 const PACK_META: Record<string, { Icon: typeof Sparkles; dark: string; light: string }> = {
+    [CHRISTMAS_PACK]: { Icon: Gift, dark: '#34D399', light: '#047857' },
     [MIXED_PACK]: { Icon: Shuffle,  dark: '#94A3B8', light: '#475569' },
     hollywood:    { Icon: Star,     dark: '#65B7F0', light: '#1F77C9' },
     bollywood:    { Icon: Film,     dark: '#EC4899', light: '#C72D7F' },

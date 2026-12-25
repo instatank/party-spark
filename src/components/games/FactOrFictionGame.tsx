@@ -41,6 +41,7 @@ const MAX_STRIKES = 3;
 // Each topic gets EITHER a lucide Icon component OR a plain emoji glyph
 // (Lucide doesn't ship a soccer-ball, so the football category renders ⚽).
 const TOPIC_META: Record<string, { tagline: string; color: string; Icon?: LucideIcon; emoji?: string }> = {
+    christmas:         { tagline: 'Santa, snow, films and carols.',   color: '#10B981', emoji: '🎄' },
     animal_kingdom:    { tagline: 'Creatures, instincts, oddities.',  color: '#22C55E', Icon: PawPrint },
     science:           { tagline: 'Physics, space, the very small.',  color: '#6366F1', Icon: Atom },
     general_knowledge: { tagline: 'A bit of everything — stay sharp.', color: '#F59E0B', Icon: Lightbulb },

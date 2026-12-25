@@ -114,8 +114,8 @@ try {
   const menu = await page.evaluate(() =>
     [...document.querySelectorAll('h3')].map(h => h.textContent.trim()));
   check(
-    JSON.stringify(menu) === JSON.stringify(['Movie Mix', 'Hollywood', 'Bollywood', 'Everything Else']),
-    `picker is exactly the four decks asked for (${menu.join(', ')})`,
+    JSON.stringify(menu) === JSON.stringify(['Christmas', 'Movie Mix', 'Hollywood', 'Bollywood', 'Everything Else']),
+    `picker is exactly the five decks asked for (${menu.join(', ')})`,
   );
 
   // a long clock, so the round does not buzz while the drive is tapping
@@ -171,6 +171,15 @@ try {
                  : `Everything Else deals only non-film clues (${general.length} cards)`);
   const kinds = new Set(general.map(c => c.kind));
   check(kinds.size > 1, `it announces more than one kind of clue (${[...kinds].join(', ')})`);
+
+  // --- Christmas deals only its own cards, of several kinds ----------------
+  await toPicker();
+  const xmas = await playRound('Christmas', 10);
+  const notXmas = xmas.filter(c => !PACK.christmas.has(c.text));
+  check(xmas.length >= 8 && notXmas.length === 0,
+    notXmas.length ? `Christmas dealt strays: ${notXmas.map(c => c.text).join(', ')}` : `Christmas deals only Christmas clues (${xmas.length} cards)`);
+  const xmasKinds = new Set(xmas.map(c => c.kind));
+  check(xmasKinds.size > 1, `Christmas announces more than one kind of clue (${[...xmasKinds].join(', ')})`);
 
   // --- and Classic is untouched --------------------------------------------
   await toCharades();

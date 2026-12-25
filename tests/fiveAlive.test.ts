@@ -57,7 +57,7 @@ describe('5 Alive category decks', () => {
     it('decks are big enough for an evening', () => {
         // 5 per turn: 450 is 90 turns of Easy before the session dedupe runs dry.
         expect(decks.easy.length).toBeGreaterThanOrEqual(450);
-        expect(decks.holidays.length).toBeGreaterThanOrEqual(100);
+        expect(decks.holidays.length).toBeGreaterThanOrEqual(130);
         for (const d of Object.keys(decks)) expect(decks[d].length, d).toBeGreaterThanOrEqual(100);
     });
 
