@@ -5,6 +5,7 @@ import type { LucideIcon } from 'lucide-react';
 
 import { sessionService } from '../../services/SessionManager';
 import { GameType } from '../../types';
+import { ChristmasQuiz } from './ChristmasQuiz';
 import TeamRosterRow from '../ui/TeamRosterRow';
 import { shareResultCard } from '../../services/shareCard';
 import { statsStore } from '../../services/statsStore';
@@ -41,7 +42,7 @@ const MAX_STRIKES = 3;
 // Each topic gets EITHER a lucide Icon component OR a plain emoji glyph
 // (Lucide doesn't ship a soccer-ball, so the football category renders ⚽).
 const TOPIC_META: Record<string, { tagline: string; color: string; Icon?: LucideIcon; emoji?: string }> = {
-    christmas:         { tagline: 'Santa, snow, films and carols.',   color: '#10B981', emoji: '🎄' },
+    christmas:         { tagline: 'True or false, against the clock.',  color: '#10B981', emoji: '🎄' },
     animal_kingdom:    { tagline: 'Creatures, instincts, oddities.',  color: '#22C55E', Icon: PawPrint },
     science:           { tagline: 'Physics, space, the very small.',  color: '#6366F1', Icon: Atom },
     general_knowledge: { tagline: 'A bit of everything — stay sharp.', color: '#F59E0B', Icon: Lightbulb },
@@ -59,7 +60,7 @@ export const FactOrFictionGame: React.FC<{ onExit: () => void }> = ({ onExit }) 
     const [difficulty, setDifficulty] = useState(1);
     const [score, setScore] = useState(0);
     const [strikes, setStrikes] = useState(0);
-    const [gameState, setGameState] = useState<'category_select' | 'playing' | 'answer_reveal' | 'team_transition' | 'round_over'>('category_select');
+    const [gameState, setGameState] = useState<'category_select' | 'quiz' | 'playing' | 'answer_reveal' | 'team_transition' | 'round_over'>('category_select');
     // Auto-expand the rules on this device's very first Fact or Fiction open.
     const [showHowToPlay, setShowHowToPlay] = useState(() => shouldAutoExpandRules('fof'));
     const [isSharing, setIsSharing] = useState(false);
@@ -278,6 +279,10 @@ export const FactOrFictionGame: React.FC<{ onExit: () => void }> = ({ onExit }) 
     // RENDER SCREENS
     // ------------------------------------------
 
+    if (gameState === 'quiz') {
+        return <ChristmasQuiz onBack={() => setGameState('category_select')} onHome={onExit} />;
+    }
+
     if (gameState === 'category_select') {
         return (
             <div className="flex flex-col h-full animate-fade-in relative z-10">
@@ -303,6 +308,21 @@ export const FactOrFictionGame: React.FC<{ onExit: () => void }> = ({ onExit }) 
                     )}
                 </div>
                 <div className="px-2 pb-6 flex-1 flex flex-col">
+                    {/* The quiz-master card stack. Above the roster because it
+                        uses neither names nor the clock. */}
+                    <button onClick={() => setGameState('quiz')} className="group relative w-full max-w-[340px] mx-auto mb-3 text-left active:scale-[0.99] transition-all duration-200">
+                        <div className="relative bg-surface-alt border border-gold/50 hover:bg-app-tint rounded-xl py-3 px-4 transition-colors overflow-hidden">
+                            <span className="absolute left-0 top-3 bottom-3 w-[3px] rounded-[2px] bg-gold" />
+                            <div className="flex items-center gap-3">
+                                <span className="flex-shrink-0 text-base leading-none">🎅</span>
+                                <div className="flex-1 min-w-0">
+                                    <h3 className="text-base font-bold text-ink leading-tight">Christmas Quiz</h3>
+                                    <p className="text-xs text-muted leading-snug truncate">25 questions to read out loud.</p>
+                                </div>
+                                <ChevronRight size={16} className="text-muted group-hover:text-ink transition-colors flex-shrink-0" />
+                            </div>
+                        </div>
+                    </button>
                     <TeamRosterRow teams={teams} onTeamsChange={setTeams} />
                     <div className="grid gap-3 max-w-[340px] mx-auto w-full">
                         {categories.map(cat => {

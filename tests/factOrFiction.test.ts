@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import data from '../src/data/fact_or_fiction.json';
+import quiz from '../src/data/christmas_quiz.json';
 
 // Fact or Fiction climbs one difficulty level per right answer and resets to
 // level 1 for every team, so a level with no questions, or one where every
@@ -32,5 +33,16 @@ describe('the Christmas topic', () => {
 
     it('fits the card', () => {
         expect(xmas.filter(q => q.text.length > 90 || q.explanation.length > 106)).toEqual([]);
+    });
+});
+
+describe('the Christmas Quiz', () => {
+    it('is 25 different questions, each with an answer the question does not give away', () => {
+        expect(quiz.questions.length).toBe(25);
+        expect(new Set(quiz.questions.map(c => c.q)).size).toBe(25);
+        for (const c of [...quiz.questions, quiz.tiebreaker]) {
+            expect(c.a.trim().length, c.q).toBeGreaterThan(0);
+            expect(c.q.toLowerCase().includes(c.a.toLowerCase()), c.q).toBe(false);
+        }
     });
 });

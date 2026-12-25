@@ -1,0 +1,34 @@
+{
+  "questions": [
+    { "q": "What did the Three Wise Men follow to find the baby Jesus?", "a": "A star" },
+    { "q": "In Home Alone, what is the name of the boy who gets left behind?", "a": "Kevin", "note": "Kevin McCallister, for a show-off." },
+    { "q": "What are pigs in blankets?", "a": "Small sausages wrapped in bacon" },
+    { "q": "How many reindeer does Santa have, if you include Rudolph?", "a": "Nine", "note": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner, Blitzen and Rudolph." },
+    { "q": "What is the name of the town where the Grinch tries to steal Christmas?", "a": "Whoville" },
+    { "q": "Finish the line: 'Dashing through the snow…'", "a": "'…in a one-horse open sleigh'", "note": "Bonus laugh: make them sing it." },
+    { "q": "Name the three things you usually find inside a Christmas cracker.", "a": "A paper hat, a joke and a small gift" },
+    { "q": "In 'The Twelve Days of Christmas', what arrives on the fifth day?", "a": "Five gold rings" },
+    { "q": "In the film Elf, which city does Buddy travel to?", "a": "New York", "note": "He goes there to find his dad." },
+    { "q": "Who sings 'All I Want for Christmas Is You'?", "a": "Mariah Carey" },
+    { "q": "Which fruit is traditionally put in the toe of a Christmas stocking?", "a": "An orange", "note": "Accept satsuma, tangerine or clementine." },
+    { "q": "In Narnia, who made it always winter but never Christmas?", "a": "The White Witch", "note": "Also accept Jadis." },
+    { "q": "What does 'Feliz Navidad' mean, and in which language?", "a": "Merry Christmas, in Spanish" },
+    { "q": "What magical present does Harry Potter get on his first Christmas at Hogwarts?", "a": "The Invisibility Cloak" },
+    { "q": "One of Santa's reindeer is named after something in space, another after the Roman god of love. Name both.", "a": "Comet and Cupid" },
+    { "q": "What brought Frosty the Snowman to life?", "a": "A magic hat", "note": "An old silk hat, in the song." },
+    { "q": "What was the name of Scrooge's old business partner, who visits him as a ghost?", "a": "Jacob Marley" },
+    { "q": "Which ballet features the Sugar Plum Fairy and the Mouse King?", "a": "The Nutcracker" },
+    { "q": "At what time on Christmas Day is the King's speech traditionally shown on TV?", "a": "3 o'clock in the afternoon" },
+    { "q": "What was traditionally hidden inside a Christmas pudding for luck?", "a": "A coin", "note": "Usually a silver sixpence." },
+    { "q": "Which country gave us the tradition of decorating a Christmas tree at home?", "a": "Germany" },
+    { "q": "What do children in France call Father Christmas?", "a": "Père Noël" },
+    { "q": "At Christmas 1914, soldiers left their trenches to meet the enemy. Which sport are they said to have played?", "a": "Football", "note": "It's known as the Christmas Truce." },
+    { "q": "Which Christmas plant has bright red leaves and comes from Mexico?", "a": "The poinsettia" },
+    { "q": "Gold, frankincense and myrrh: what is frankincense made from?", "a": "Tree sap", "note": "Accept resin. It's burned for its smell." }
+  ],
+  "tiebreaker": {
+    "q": "How tall, in metres, was the tallest snowperson ever built? Closest guess wins.",
+    "a": "37.21 metres",
+    "note": "About 122 feet. She was called Olympia and was built in Maine, USA, in 2008."
+  }
+}

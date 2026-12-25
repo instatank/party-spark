@@ -1,5 +1,5 @@
 // PartySpark dev-only drive: the Christmas decks in 5 Alive (Holidays) and
-// Fact or Fiction. Charades' Christmas deck is covered by
+// Fact or Fiction, plus the read-aloud Christmas Quiz. Charades' Christmas deck is covered by
 // drive-charades-one-clue.mjs. Checks the cards on screen come from the right
 // deck, and that Fact or Fiction's verdict agrees with the JSON.
 //
@@ -33,12 +33,15 @@ const open = async game => {
   return page;
 };
 /** Wait for the element, then click it. */
-const tap = async (page, sel, text) => {
-  await page.waitForFunction((sel, text) => {
-    const el = [...document.querySelectorAll(sel)].find(e => e.textContent.trim().toLowerCase().startsWith(text.toLowerCase()));
+const tap = async (page, sel, text, exact = false) => {
+  await page.waitForFunction((sel, text, exact) => {
+    const el = [...document.querySelectorAll(sel)].find(e => {
+      const t = e.textContent.trim().toLowerCase();
+      return exact ? t === text.toLowerCase() : t.startsWith(text.toLowerCase());
+    });
     if (el) el.click();
     return !!el;
-  }, { timeout: 15000 }, sel, text);
+  }, { timeout: 15000 }, sel, text, exact);
   await sleep(350);
 };
 /** Any exact element text on screen that belongs to `known`. */
@@ -53,7 +56,7 @@ const facts = async () => {
   const page = await open('Fact or Fiction');
   await page.waitForFunction(() => document.body.innerText.includes('Christmas'));
   await shot(page, 'fof-picker');
-  await tap(page, 'button h3', 'Christmas');
+  await tap(page, 'button h3', 'Christmas', true);
   const seen = [];
   for (let i = 0; i < 12; i++) {
     const text = await onScreen(page, FACTS.keys());
@@ -75,6 +78,34 @@ const facts = async () => {
   check(seen.slice(0, 10).every((q, i) => q.difficultyLevel === i + 1), `right answers climb a level each time (${seen.map(q => q.difficultyLevel).join(' ')})`);
 };
 
+/** The read-aloud quiz: every card in order, answer hidden until asked for. */
+const quiz = async () => {
+  const { questions, tiebreaker } = read('christmas_quiz');
+  const page = await open('Fact or Fiction');
+  await tap(page, 'button h3', 'Christmas Quiz');
+  const text = () => page.evaluate(() => document.body.innerText);
+  const answer = () => page.evaluate(() => [...document.querySelectorAll('p')].find(p => p.textContent === 'Answer')?.nextElementSibling.textContent ?? null);
+  let bad = 0;
+  for (const [i, c] of [...questions, tiebreaker].entries()) {
+    if (!(await text()).includes(c.q) || await answer() !== null) bad++;
+    if (i === 14) await shot(page, 'quiz-question');
+    await page.evaluate(() => [...document.querySelectorAll('button')].find(b => b.textContent.includes('Show answer')).click());
+    await sleep(120);
+    if (await answer() !== c.a) bad++;
+    if (i === 14) {
+      await shot(page, 'quiz-answer');
+      await page.reload({ waitUntil: 'domcontentloaded' });
+      await tap(page, '.game-card h3', 'Fact or Fiction');
+      await tap(page, 'button h3', 'Christmas Quiz');
+      check((await text()).includes(c.q), 'the quiz reopens at the same question after a reload');
+    }
+    await page.evaluate(() => [...document.querySelectorAll('button')].find(b => /Next question|Tie-breaker|Start again/.test(b.textContent)).click());
+    await sleep(120);
+  }
+  check(bad === 0, `Christmas Quiz: all ${questions.length} questions and the tie-breaker, answers hidden until tapped`);
+  check((await text()).includes(questions[0].q), 'Start again returns to question 1');
+};
+
 const alive = async () => {
   const page = await open('5 Alive');
   await tap(page, 'button', 'Just Play').catch(() => {});
@@ -87,7 +118,7 @@ const alive = async () => {
 
 // One at a time: Chromium pauses animation frames in a background tab, and
 // both the round clock and waitForFunction run on them.
-for (const run of [facts, alive]) await run().catch(e => check(false, `[drive] ${e.message}`));
+for (const run of [facts, quiz, alive]) await run().catch(e => check(false, `[drive] ${e.message}`));
 await browser.close();
 for (const f of fail.filter(f => f.startsWith('[page'))) console.log(`  ✗ ${f}`);
 console.log(fail.length ? `\n${fail.length} failure(s)` : '\nChristmas drive clean');
